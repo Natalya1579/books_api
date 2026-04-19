@@ -1,5 +1,6 @@
 from app.database import get_db_connection
 
+
 def get_items(
         page=1,             # Если не указан, ставим 1
         per_page=10,        # Если не указан, ставим 10

@@ -1,6 +1,6 @@
 import csv
-
 import os
+
 from app.database import get_db_connection, init_db
 
 
@@ -64,7 +64,9 @@ def import_csv_to_sqlite(csv_path):
 
 
 if __name__ == "__main__":
-    script_dir = os.path.dirname(os.path.abspath(__file__))  # получить папку scripts
+    script_dir = os.path.dirname(
+        os.path.abspath(__file__)
+    )                                            # получить папку scripts
     project_root = os.path.dirname(script_dir)   # корень проекта
     csv_file = os.path.join(project_root, "data", "books.csv")
 
