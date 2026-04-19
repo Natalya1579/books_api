@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Книги МИФ</title>
+</head>
+<body>
+    <h1>API Книги МИФ</h1>
+    <p>API для доступа к данным о бизнес-книгах</p>
+
+    <h2>API Endpoint</h2>
+    <div class="endpoint">
+        <strong>GET /api/items</strong> - получить список книг в формате JSON
+    </div>
+    <h2>Параметры (все необязательные)</h2>
+    <ul>
+        <li><strong>page</strong> - номер страницы (по умолчанию 1)</li>
+        <li><strong>per_page</strong> - книг на странице (от 1 до 10, по умолчанию 10)</li>
+        <li><strong>sort_by</strong> - сортировка (name, price, discount)</li>
+        <li><strong>order</strong> - направление (asc или desc, по умолчанию asc)</li>
+        <li><strong>price_min</strong> - минимальная цена</li>
+        <li><strong>price_max</strong> - максимальная цена</li>
+    </ul>
+    <h2>Примеры запросов к API</h2>
+    <pre>
+        GET /api/items?per_page=5
+        GET /api/items?page=2&per_page=10
+        GET /api/items?price_min=500&price_max=1000
+        GET /api/items?sort_by=price&order=desc
+        GET /api/items?page=1&per_page=5&price_min=300&sort_by=name
+    </pre>
+</body>
+</html>

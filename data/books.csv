@@ -1,0 +1,921 @@
+﻿index,name,url,price,in_stock,discount
+1,45 татуировок менеджера. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-menedzera-legkii-vybor/,334.0,True,25.0
+2,Комплект «Антология бизнеса МИФ»,https://www.mann-ivanov-ferber.ru/catalog/product/antologiia-biznesa-mif/,1421.0,True,25.0
+3,OKR в российском бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/vnedrenie-okr-podxoda-v-rossiiskix-kompaniiax/,896.0,True,25.0
+4,Стратегия голубого океана. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/strategiia-golubogo-okeana-neon-pocketbooks/,394.0,True,25.0
+5,Комплект «Антология саморазвития МИФ»,https://www.mann-ivanov-ferber.ru/catalog/product/komplekt-antologiia-samorazvitiia-mif/,1421.0,True,25.0
+6,Создающие ценность,https://www.mann-ivanov-ferber.ru/catalog/product/empowered/,1121.0,True,25.0
+7,Маркетинг впечатлений,https://www.mann-ivanov-ferber.ru/catalog/product/marketing-vpecatlenii/,,False,
+8,Додо: от подвала до миллиарда,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-o-dodo-picce/,784.0,True,25.0
+9,Это мы берем!,https://www.mann-ivanov-ferber.ru/catalog/product/the-power-of-instinct/,746.0,True,25.0
+10,Венчурное мышление,https://www.mann-ivanov-ferber.ru/catalog/product/the-venture-mindset/,1009.0,True,25.0
+11,Системное мышление,https://www.mann-ivanov-ferber.ru/catalog/product/azbuka-sistemnogo-myishleniya/,859.0,True,25.0
+12,Маркетинговые исследования на практике,https://www.mann-ivanov-ferber.ru/catalog/product/marketingovye-issledovaniia/,619.0,True,25.0
+13,"Читай, пиши, управляй: блокчейн как новая эра интернета",https://www.mann-ivanov-ferber.ru/catalog/product/read-write-own/,1084.0,True,25.0
+14,Упакуй и продай,https://www.mann-ivanov-ferber.ru/catalog/product/find-your-red-thread/,,False,25.0
+15,Проектное управление: как правильно делать правильные вещи,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-proektami/,1009.0,True,25.0
+16,SETTERS,https://www.mann-ivanov-ferber.ru/catalog/product/setters/,746.0,True,25.0
+17,Детский мир: перезагрузка,https://www.mann-ivanov-ferber.ru/catalog/product/detskij-mir/,808.0,True,55.0
+18,12 недель в году,https://www.mann-ivanov-ferber.ru/catalog/product/12-nedel-v-godu-new/,746.0,True,25.0
+19,ИИ-2041,https://www.mann-ivanov-ferber.ru/catalog/product/ai-2041/,,False,25.0
+20,"Данные: визуализируй, расскажи, используй",https://www.mann-ivanov-ferber.ru/catalog/product/dannye-vizualiziruj-rasskazhi-ispolzuj/,400.0,True,71.0
+21,Эстетический интеллект,https://www.mann-ivanov-ferber.ru/catalog/product/esteticheskij-intellekt/,821.0,True,25.0
+22,45 татуировок личности,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-lichnosti/,971.0,True,25.0
+23,Принципы,https://www.mann-ivanov-ferber.ru/catalog/product/princzipyi/,2621.0,True,25.0
+24,Стратегия голубого океана,https://www.mann-ivanov-ferber.ru/catalog/product/blueoceanstrategy/,1421.0,True,25.0
+25,"Номер 1. Как стать лучшим в том, что ты делаешь",https://www.mann-ivanov-ferber.ru/catalog/product/nomer_odin/,1271.0,True,25.0
+26,45 татуировок менеджера,https://www.mann-ivanov-ferber.ru/catalog/product/tattoos/,1346.0,True,25.0
+27,Пять пороков команды,https://www.mann-ivanov-ferber.ru/catalog/product/arshipfable/,784.0,True,25.0
+28,Клиенты на всю жизнь,https://www.mann-ivanov-ferber.ru/catalog/product/001/,694.0,True,25.0
+29,От хорошего к великому,https://www.mann-ivanov-ferber.ru/catalog/product/good-great/,1421.0,True,25.0
+30,Выбор сильнейших. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/vybor-silneisix-neon-pocketbooks/,394.0,True,25.0
+31,Свобода в квадрате,https://www.mann-ivanov-ferber.ru/catalog/product/svoboda-v-kvadrate-put-ot-pervogo-metra-do-licnoi-nezavisimosti/,1781.0,True,15.0
+32,Клиенты на всю жизнь. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/klienty-na-vsiu-zizn-legkii-vybor/,334.0,True,25.0
+33,Гормоны счастья. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/gormony-scastia-legkii-vybor/,334.0,True,25.0
+34,Запомни это. Книга-тренинг по быстрому и эффективному развитию памяти. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/zapomni-eto-kniga-trening-po-bystromu-i-effektivnomu-razvitiiu-pamiati-poketbuk/,394.0,True,25.0
+35,Цифровое мышление в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/cifrovoe-myslenie-v-biznese/,971.0,True,25.0
+36,Экономическая эволюция,https://www.mann-ivanov-ferber.ru/catalog/product/the-wealth-of-species/,1196.0,True,25.0
+37,Суперобучение. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/superobucenie-poketbuk/,394.0,True,25.0
+38,Обнимите своих клиентов. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/obnimite-svoix-klientov-legkii-vybor/,334.0,True,25.0
+39,Никогда-нибудь. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/nikogda-nibud-legkii-vybor/,334.0,True,25.0
+40,Камасутра для оратора. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/kamasutra-dlia-oratora-legkii-vybor/,356.0,True,25.0
+41,45 татуировок личности. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-licnosti-legkii-vybor/,334.0,True,25.0
+42,«1 из 10»: стратегия упрощения для устойчивого развития бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/the-top-thinking-in-business-management-choosing-number-one-and-giving-up-the-rest/,784.0,True,25.0
+43,Супермастерство,https://www.mann-ivanov-ferber.ru/catalog/product/get-better-at-anything-12-maxims-for-mastery/,859.0,True,25.0
+44,Дофаномика,https://www.mann-ivanov-ferber.ru/catalog/product/dofanomika/,746.0,True,25.0
+45,Не теоретик,https://www.mann-ivanov-ferber.ru/catalog/product/ne-teoretik-prakticeskii-kodeks-upravlenca/,971.0,True,25.0
+46,Бизнес как система отношений,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-kak-sistema-otnosenii/,971.0,True,25.0
+47,Сложные подчиненные: новые вызовы,https://www.mann-ivanov-ferber.ru/catalog/product/sloznye-podcinennye-cast-2/,896.0,True,25.0
+48,Софт-скиллы незаменимого лидера,https://www.mann-ivanov-ferber.ru/catalog/product/be-the-unicorn/,709.0,True,25.0
+49,Организуй и управляй,https://www.mann-ivanov-ferber.ru/catalog/product/effektivnoe-upravlenie-kompaniei/,634.0,True,25.0
+50,Это база: финансовая грамотность для подростков,https://www.mann-ivanov-ferber.ru/catalog/product/finansovaia-gramotnost-dlia-podrostkov-s-maksimom-batyrevym/,671.0,True,25.0
+51,Рентабельность: операционная эффективность в ближайшие 10 лет,https://www.mann-ivanov-ferber.ru/catalog/product/profitability/,896.0,True,25.0
+52,Простой сложный разговор,https://www.mann-ivanov-ferber.ru/catalog/product/prostoi-sloznyi-razgovor/,746.0,True,25.0
+53,Норм работа,https://www.mann-ivanov-ferber.ru/catalog/product/norm-rabota/,559.0,True,25.0
+54,Стратегия личности,https://www.mann-ivanov-ferber.ru/catalog/product/personalnaia-strategiia/,1046.0,True,25.0
+55,Пять пороков команды. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/piat-porokov-komandy-neon-pocketbooks/,394.0,True,25.0
+56,Как устроена экономика. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/kak-ustroena-ekonomika-neon-pocketbooks/,394.0,True,25.0
+57,12 недель в году. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/12-nedel-v-godu-neon-pocketbooks/,356.0,True,25.0
+58,По собственному выбору: от хорошего к великому. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/po-sobstvennomu-vyboru-ot-xorosego-k-velikomu-neon-pocketbooks/,356.0,True,25.0
+59,От хорошего к великому. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/ot-xorosego-k-velikomu-neon-pocketbooks/,356.0,True,25.0
+60,Обнимите своих клиентов. Практика выдающегося обслуживания. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/obnimite-svoix-klientov-praktika-vydaiushhegosia-obsluzivaniia-neon-pocketbooks/,394.0,True,25.0
+61,Эффективный конфликт,https://www.mann-ivanov-ferber.ru/catalog/product/resenie-konfliktov-v-biznes-kommunikaciiax/,671.0,True,25.0
+62,"Знакомьтесь, Черчилль",https://www.mann-ivanov-ferber.ru/catalog/product/meeting-churchill/,934.0,True,25.0
+63,Как привести дела в порядок. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/kak-privesti-dela-v-poriadok-neon-pocketbooks/,409.0,True,25.0
+64,Здоровая продуктивность. Максимальные результаты без выгорания. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/zdorovaia-produktivnost-maksimalnye-rezultaty-bez-vygoraniia-neon-pocketbooks/,334.0,True,25.0
+65,Управление продуктом: российская практика,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-produktom-rossiiskii-opyt/,1271.0,True,25.0
+66,Эффективное чтение,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-pro-obrabotku-informacii/,634.0,True,25.0
+67,Инвестиции без риска 2.0,https://www.mann-ivanov-ferber.ru/catalog/product/kak-kopit-investirovat-i-upravliat-licnymi-finansami-v-novyx-usloviiax/,671.0,True,25.0
+68,Лебер. Дела в горку,https://www.mann-ivanov-ferber.ru/catalog/product/dela-v-gorku,1121.0,True,25.0
+69,"ВЭБ.РФ. Команда, которая изменила себя",https://www.mann-ivanov-ferber.ru/catalog/product/vebrf-komanda-kotoraia-izmenila-sebia/,1121.0,True,25.0
+70,Вся правда о карьерном успехе,https://www.mann-ivanov-ferber.ru/catalog/product/the-unspoken-truths-for-career-success/,694.0,True,25.0
+71,Психометрика в EdTech: первые шаги,https://www.mann-ivanov-ferber.ru/catalog/product/psychometrics-in-edtech-first-steps/,934.0,True,25.0
+72,Культура роста,https://www.mann-ivanov-ferber.ru/catalog/product/cultures-of-growth/,1346.0,True,25.0
+73,Устойчивое развитие,https://www.mann-ivanov-ferber.ru/catalog/product/esg-transformaciia-rossiiskogo-biznesa/,,False,25.0
+74,Выйди из зоны комфорта. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/vyidi-iz-zony-komforta-legkii-vybor/,334.0,True,25.0
+75,MBA за 12 недель,https://www.mann-ivanov-ferber.ru/catalog/product/the-12-week-mba/,746.0,True,25.0
+76,Корпорацию не нагнешь,https://www.mann-ivanov-ferber.ru/catalog/product/prodiuser/,200.0,True,80.0
+77,Никогда не ешьте в одиночку и другие правила нетворкинга. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/nikogda-ne-este-v-odinocku-i-drugie-pravila-netvorkinga/,409.0,True,25.0
+78,Бизнес EQ,https://www.mann-ivanov-ferber.ru/catalog/product/high-eq-communication/,859.0,True,25.0
+79,Камасутра для оратора. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/kamasutra-dlia-oratora-neon-pocketbooks/,356.0,True,25.0
+80,Как устроен ChatGPT?,https://www.mann-ivanov-ferber.ru/catalog/product/what-is-chatgpt-doing-and-why-does-it-work/,,False,25.0
+81,Камасутра для оратора,https://www.mann-ivanov-ferber.ru/catalog/product/kamasutra-dlia-oratora/,,False,25.0
+82,Путешествия как инвестиция в себя,https://www.mann-ivanov-ferber.ru/catalog/product/putesestviia-meniaiushhie-zizn/,896.0,True,25.0
+83,Бизнес-манга: Сильный лидер Юкари,https://www.mann-ivanov-ferber.ru/catalog/product/manga-for-business-improving-relationships-and-communication/,1009.0,True,25.0
+84,Бизнес-манга: Стратегия бизнеса Кадзуми,https://www.mann-ivanov-ferber.ru/catalog/product/manga-for-business-analyzing-and-solving-problems/,1009.0,True,25.0
+85,Ценности Huawei,https://www.mann-ivanov-ferber.ru/catalog/product/klientoorientirovannost-glavnaia-pricina-sushhestvovaniia-huawei/,1046.0,True,25.0
+86,ANTI-TIME-менеджмент,https://www.mann-ivanov-ferber.ru/catalog/product/anti-time-management/,634.0,True,25.0
+87,От предвидения к власти,https://www.mann-ivanov-ferber.ru/catalog/product/power-and-prediction/,971.0,True,25.0
+88,Душа машины,https://www.mann-ivanov-ferber.ru/catalog/product/dusha-mashiny/,746.0,True,25.0
+89,От «Энигмы» до ChatGPT,https://www.mann-ivanov-ferber.ru/catalog/product/ii-v-sovremennyx-professiiax/,,False,25.0
+90,Самый богатый человек в Вавилоне,https://www.mann-ivanov-ferber.ru/catalog/product/the-richest-man-in-babylon/,,False,25.0
+91,Agile-трансформация,https://www.mann-ivanov-ferber.ru/catalog/product/raskryvaya-gibkost-biznesa/,673.0,True,55.0
+92,"Не нанимайте ассистента, пока не прочитаете эту книгу",https://www.mann-ivanov-ferber.ru/catalog/product/ne-nanimaite-assistenta-poka-ne-procitaete-etu-knigu/,,False,25.0
+93,Движущая сила организации,https://www.mann-ivanov-ferber.ru/catalog/product/dvizushhaia-sila-organizacii/,896.0,True,25.0
+94,Время делать бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/marketing-v-rossii/,448.0,True,55.0
+95,Мои принципы. Блокнот-планнер от Рэя Далио (красный),https://www.mann-ivanov-ferber.ru/catalog/product/principles-journal/,650.0,True,55.0
+96,Мои принципы. Блокнот-планнер от Рэя Далио (черный),https://www.mann-ivanov-ferber.ru/catalog/product/moi-principy-bloknot-planner-ot-reia-dalio-cernyi/,,False,25.0
+97,Авантюрист из Netflix,https://www.mann-ivanov-ferber.ru/catalog/product/watch-and-learn/,448.0,True,55.0
+98,Шесть гениев команды,https://www.mann-ivanov-ferber.ru/catalog/product/the-6-types-of-working-genius/,,False,25.0
+99,"Как убедить тех, кого хочется прибить",https://www.mann-ivanov-ferber.ru/catalog/product/good-arguments/,746.0,True,25.0
+100,Циркулярная экономика,https://www.mann-ivanov-ferber.ru/catalog/product/the-circular-economy-handbook/,628.0,True,55.0
+101,Почему Рэйса в стрессе?,https://www.mann-ivanov-ferber.ru/catalog/product/manga-for-business/,300.0,True,75.0
+102,Метавнимание,https://www.mann-ivanov-ferber.ru/catalog/product/ot-potoka-k-ritmu/,,False,25.0
+103,Крутой менеджер Сакигакэ,https://www.mann-ivanov-ferber.ru/catalog/product/manga-for-business-managing-difficult-change/,300.0,True,75.0
+104,Не мешай своему будущему,https://www.mann-ivanov-ferber.ru/catalog/product/ne-mesai-svoemu-budushhemu/,403.0,True,55.0
+105,Главное правило мышления,https://www.mann-ivanov-ferber.ru/catalog/product/getting-to-neutral/,,False,25.0
+106,Маримо хочет спасти бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/manga-for-business-marketing/,300.0,True,75.0
+107,Продуктовый маркетинг по любви,https://www.mann-ivanov-ferber.ru/catalog/product/loved/,,False,25.0
+108,"На пределе. Узнай, на что ты способен, за неделю",https://www.mann-ivanov-ferber.ru/catalog/product/na-predele-uznaj-na-chto-ti-sposoben/,,False,25.0
+109,Как люди убеждают,https://www.mann-ivanov-ferber.ru/catalog/product/magic-words/,,False,25.0
+110,45 татуировок личности. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-licnosti-neon-pocketbooks/,356.0,True,25.0
+111,Деньги будут с тобой,https://www.mann-ivanov-ferber.ru/catalog/product/dengi-i-predubezdeniia/,521.0,True,25.0
+112,Пять пороков команды: практика преодоления,https://www.mann-ivanov-ferber.ru/catalog/product/overcoming-the-five-dysfunctions-of-a-team/,746.0,True,25.0
+113,Психология убеждения. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/psixologiia-ubezdeniia-neon-pocketbooks/,356.0,True,25.0
+114,Cultivating common sense,https://www.mann-ivanov-ferber.ru/catalog/product/cultivating-common-sense/,,False,
+115,Магия таблиц,https://www.mann-ivanov-ferber.ru/catalog/product/magiia-tablic/,1271.0,True,25.0
+116,Харизма лидера,https://www.mann-ivanov-ferber.ru/catalog/product/charismatic-leader/,,False,25.0
+117,"Анализируй быстро, решай смело",https://www.mann-ivanov-ferber.ru/catalog/product/how-to-make-better-decision/,448.0,True,55.0
+118,Почему никто не рассказал мне этого о деньгах раньше?,https://www.mann-ivanov-ferber.ru/catalog/product/why-didnt-anyone-tell-me-this-about-money-before/,493.0,True,55.0
+119,Культурный интеллект,https://www.mann-ivanov-ferber.ru/catalog/product/leading-with-cultural-intelligence/,,False,25.0
+120,Самый Богатый человек в Вавилоне,https://www.mann-ivanov-ferber.ru/catalog/product/samyi-bogatyi-celovek-v-vavilone-podarocnoe-izdanie/,821.0,True,25.0
+121,Сильный бренд,https://www.mann-ivanov-ferber.ru/catalog/product/kellogg-on-branding-in-a-hyper-connected-world/,,False,25.0
+122,Мышление без слепых зон,https://www.mann-ivanov-ferber.ru/catalog/product/myslenie-razvedcika/,896.0,True,25.0
+123,Учись как профи,https://www.mann-ivanov-ferber.ru/catalog/product/outsmart-your-brain/,,False,25.0
+124,Развитие бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/scaling-up/,1946.0,True,25.0
+125,Мыслить деньгами,https://www.mann-ivanov-ferber.ru/catalog/product/my-money-my-way/,,False,25.0
+126,Лидерство в карьере и личной жизни,https://www.mann-ivanov-ferber.ru/catalog/product/liderstvo-v-karere-i-licnoi-zizni/,605.0,True,55.0
+127,Речевое обаяние,https://www.mann-ivanov-ferber.ru/catalog/product/tehnika-rechi/,,False,25.0
+128,Лучшие среди великих,https://www.mann-ivanov-ferber.ru/catalog/product/competing-in-the-new-world-of-work/,439.0,True,55.0
+129,Смысл. Цели. Вовлеченность,https://www.mann-ivanov-ferber.ru/catalog/product/purpose-meaning-and-passion/,,False,25.0
+130,Харизма,https://www.mann-ivanov-ferber.ru/catalog/product/leadership-presence/,,False,25.0
+131,Самосознание: понять сильные стороны и ценности,https://www.mann-ivanov-ferber.ru/catalog/product/self-awareness/,,False,25.0
+132,Уверенность,https://www.mann-ivanov-ferber.ru/catalog/product/uverennost/,,False,25.0
+133,Хочу свой бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/marketing-vahrushev/,634.0,True,25.0
+134,Моя следующая версия —  Я 2.0,https://www.mann-ivanov-ferber.ru/catalog/product/moia-karera-v-moix-rukax/,326.0,True,55.0
+135,Стоик,https://www.mann-ivanov-ferber.ru/catalog/product/stoik/,,False,
+136,Титан,https://www.mann-ivanov-ferber.ru/catalog/product/titan/,,False,25.0
+137,Сначала люди,https://www.mann-ivanov-ferber.ru/catalog/product/talent/,,False,25.0
+138,Не стойте в очереди за успехом,https://www.mann-ivanov-ferber.ru/catalog/product/the-power-of-one-more/,326.0,True,55.0
+139,Русский нетворкинг,https://www.mann-ivanov-ferber.ru/catalog/product/russkii-netvorking/,1046.0,True,25.0
+140,От одного пользователя до миллиона,https://www.mann-ivanov-ferber.ru/catalog/product/the-cold-start-problem/,,False,25.0
+141,DASHA GAUSER: ДНК моды,https://www.mann-ivanov-ferber.ru/catalog/product/moda-naiznanku/,,False,25.0
+142,Назови и продай,https://www.mann-ivanov-ferber.ru/catalog/product/nazovi-i-prodai/,,False,25.0
+143,Взаимная лояльность,https://www.mann-ivanov-ferber.ru/catalog/product/winning-on-purpose/,,False,25.0
+144,Эстетика как код бренда,https://www.mann-ivanov-ferber.ru/catalog/product/the-art-of-excellent-products/,656.0,True,25.0
+145,Капитал. Критика политической экономии. Том первый,https://www.mann-ivanov-ferber.ru/catalog/product/kapital-v-treh-tomah/,,False,25.0
+146,Капитал. Критика политической экономии. Том третий,https://www.mann-ivanov-ferber.ru/catalog/product/kapital-kritika-politiceskoi-ekonomii-3/,1033.0,True,55.0
+147,Капитал. Критика политической экономии. Том второй,https://www.mann-ivanov-ferber.ru/catalog/product/kapital-kritika-politiceskoi-ekonomii/,1033.0,True,55.0
+148,Гении и аутсайдеры. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/genii-i-autsaidery-neon-pocketbooks/,356.0,True,25.0
+149,Съедобная экономика,https://www.mann-ivanov-ferber.ru/catalog/product/edible-economics/,,False,25.0
+150,Как разговаривать с мудаками. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/kak-razgovarivat-s-mudakami-neon-pocketbooks/,431.0,True,25.0
+151,Советы карьерного консультанта,https://www.mann-ivanov-ferber.ru/catalog/product/karera-v-krizis/,425.0,True,55.0
+152,Финансист,https://www.mann-ivanov-ferber.ru/catalog/product/the-financier/,,False,25.0
+153,Взлом стратегии,https://www.mann-ivanov-ferber.ru/catalog/product/the-crux/,,False,25.0
+154,Трачу и приобретаю,https://www.mann-ivanov-ferber.ru/catalog/product/ne-trachu-a-priobretayu/,394.0,True,55.0
+155,Психология сарафанного радио,https://www.mann-ivanov-ferber.ru/catalog/product/psixologiia-sarafannogo-radio/,,False,25.0
+156,Персональная инфраструктура,https://www.mann-ivanov-ferber.ru/catalog/product/personalnaia-infrastruktura/,,False,25.0
+157,Экспонента,https://www.mann-ivanov-ferber.ru/catalog/product/the-exponential-age/,,False,25.0
+158,Великая сила перемен,https://www.mann-ivanov-ferber.ru/catalog/product/the-ladder/,521.0,True,25.0
+159,Сверхмышление,https://www.mann-ivanov-ferber.ru/catalog/product/sverxmyslenie/,,False,25.0
+160,Запомни это,https://www.mann-ivanov-ferber.ru/catalog/product/razvitie-pamyati/,358.0,True,55.0
+161,45 татуировок менеджера. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-menedzera-pravila-rossiiskogo-rukovoditelia-neon-pocketbooks/,409.0,True,25.0
+162,Взломай код общения,https://www.mann-ivanov-ferber.ru/catalog/product/cues-master-the-secret-language-of-charismatic-communication/,,False,25.0
+163,Стратегия процветания,https://www.mann-ivanov-ferber.ru/catalog/product/winning-the-right-game/,,False,25.0
+164,Никаких правил. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/nikakih-pravil-neon-pocketbooks/,,False,25.0
+165,Сложные подчиненные. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/sloznye-podcinennye-neon-pocketbooks/,409.0,True,25.0
+166,45 татуировок продавана. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-prodavana-neon-pocketbooks/,409.0,True,25.0
+167,Эстетический интеллект. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/esteticeskii-intellekt-neon-pocketbooks/,,False,
+168,Никогда-нибудь. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/nikogda-nibud-neon-pocketbooks/,394.0,True,25.0
+169,Сила воли. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/sila-voli-kak-razvit-i-ukrepit-neon-pocketbooks/,356.0,True,25.0
+170,Самый Богатый человек в Вавилоне. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/samyi-bogatyi-celovek-v-vavilone-poketbuk/,,False,25.0
+171,По собственному выбору: от хорошего к великому,https://www.mann-ivanov-ferber.ru/catalog/product/po-sobstvennomu-vyboru-ot-xorosego-k-velikomu/,,False,25.0
+172,Гарвардский метод переговоров,https://www.mann-ivanov-ferber.ru/catalog/product/garvardskij-metod-peregovorov/,,False,25.0
+173,Токсичные коллеги,https://www.mann-ivanov-ferber.ru/catalog/product/jerks-at-work/,,False,25.0
+174,ГЕН команды,https://www.mann-ivanov-ferber.ru/catalog/product/motivaciya/,,False,25.0
+175,Психология убеждения,https://www.mann-ivanov-ferber.ru/catalog/product/psihologiya-ubezhdeniya/,784.0,True,25.0
+176,Эффективное мышление,https://www.mann-ivanov-ferber.ru/catalog/product/effectivnoe-myshlenie/,,False,25.0
+177,Развиваем эмоциональный интеллект,https://www.mann-ivanov-ferber.ru/catalog/product/razvitie-emocionalnogo-intellekta/,,False,25.0
+178,В потоке перемен,https://www.mann-ivanov-ferber.ru/catalog/product/flux/,,False,25.0
+179,Принципы изменения мирового порядка,https://www.mann-ivanov-ferber.ru/catalog/product/principles-for-dealing-with-the-changing-world-order/,2321.0,True,25.0
+180,Новые принципы делового общения,https://www.mann-ivanov-ferber.ru/catalog/product/novye-principy-delovogo-obsheniya/,1013.0,True,25.0
+181,Менеджмент во время шторма,https://www.mann-ivanov-ferber.ru/catalog/product/menedzhment-vo-vremya-shtorma/,671.0,True,25.0
+182,Есть контакт!,https://www.mann-ivanov-ferber.ru/catalog/product/est-kontakt/,,False,25.0
+183,Ценные сотрудники,https://www.mann-ivanov-ferber.ru/catalog/product/impact-players/,,False,25.0
+184,Сила в доверии,https://www.mann-ivanov-ferber.ru/catalog/product/sila-v-doverii/,,False,25.0
+185,Анатомия мира,https://www.mann-ivanov-ferber.ru/catalog/product/the-anatomy-of-peace/,,False,25.0
+186,Принципы экономики,https://www.mann-ivanov-ferber.ru/catalog/product/principy-ekonomiki/,,False,25.0
+187,"Работа, которая заряжает",https://www.mann-ivanov-ferber.ru/catalog/product/energiya-v-rabote/,1046.0,True,25.0
+188,Воодушевление отделов продаж,https://www.mann-ivanov-ferber.ru/catalog/product/voodushevlenie-otdelov-prodazh/,1084.0,True,25.0
+189,Ставка на себя,https://www.mann-ivanov-ferber.ru/catalog/product/bet-on-yourself/,,False,25.0
+190,Больше чем руководитель,https://www.mann-ivanov-ferber.ru/catalog/product/management-mess-to-leadership-success/,,False,25.0
+191,Как разговаривать с мудаками. Новый покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/kak-razgovarivat-s-mudakami-novyj-poketbuk/,,False,
+192,Никаких правил. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/nikakih-pravil-poketbuk/,,False,25.0
+193,Стратегии перемен,https://www.mann-ivanov-ferber.ru/catalog/product/change/,,False,25.0
+194,БРРР!-эффект,https://www.mann-ivanov-ferber.ru/catalog/product/brrr-r-r-effekt/,,False,25.0
+195,Недвижимость на каждый день,https://www.mann-ivanov-ferber.ru/catalog/product/nedvizhimost-na-kazhdyj-den/,,False,25.0
+196,Бизнес по чуть-чуть. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-po-chut-chut-poketbuk/,431.0,True,25.0
+197,Клиенты на всю жизнь. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/klienty-na-vsyu-zhizn-poketbuk/,,False,
+198,Scrum на практике,https://www.mann-ivanov-ferber.ru/catalog/product/scrum-na-praktike/,,False,25.0
+199,Обратная связь,https://www.mann-ivanov-ferber.ru/catalog/product/obratnaya-svyaz/,,False,25.0
+200,Гугл Драйв,https://www.mann-ivanov-ferber.ru/catalog/product/gugl-draiv/,,False,
+201,Агент влияния,https://www.mann-ivanov-ferber.ru/catalog/product/agent-vliyaniya/,,False,25.0
+202,Никогда не управляйте в одиночку,https://www.mann-ivanov-ferber.ru/catalog/product/nikogda-ne-upravlyajte-v-odinochku/,,False,25.0
+203,Джедайские техники. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/dzedaiskie-texniki-neon-pocketbooks/,394.0,True,25.0
+204,Эстетический интеллект. Как его развивать и использовать в бизнесе и жизни. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/esteticheskij-intellekt-kak-ego-razvivat-i-ispolzovat-v-biznese-i-zhizni-poketbuk/,,False,
+205,Не работайте с мудаками. Новый покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/ne-rabotajte-s-mudakami-poketbuk-nov/,,False,
+206,45 татуировок менеджера. Правила российского руководителя. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-menedzhera-pravila-rossijskogo-rukovoditelya-poketbuk/,,False,
+207,45 татуировок продавана. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-prodavana-poketbuk/,,False,25.0
+208,Цель-Действие-Результат,https://www.mann-ivanov-ferber.ru/catalog/product/cel-dejstvie-rezultat/,,False,25.0
+209,Думай о смысле,https://www.mann-ivanov-ferber.ru/catalog/product/dumaj-o-smysle/,,False,25.0
+210,Персональная стратегия,https://www.mann-ivanov-ferber.ru/catalog/product/personalnaya-strategiya/,,False,25.0
+211,Юмор — это серьезно,https://www.mann-ivanov-ferber.ru/catalog/product/yumor-eto-serezn/,,False,25.0
+212,Живая организация,https://www.mann-ivanov-ferber.ru/catalog/product/zhivaya-organizaciya/,,False,25.0
+213,Быть лидером,https://www.mann-ivanov-ferber.ru/catalog/product/byt-liderom/,,False,25.0
+214,Эмоциональный интеллект в сложных коммуникациях,https://www.mann-ivanov-ferber.ru/catalog/product/emocionalnyj-intellekt-v-slozhnyh-kommunikaciyah/,,False,25.0
+215,Департамент здравого смысла,https://www.mann-ivanov-ferber.ru/catalog/product/departament-zdravogo-smysla/,,False,25.0
+216,"Прогейминг, Overwatch, киберспорт",https://www.mann-ivanov-ferber.ru/catalog/product/progejming-overwatch-kibersport/,100.0,True,92.0
+217,Устойчивы к будущему,https://www.mann-ivanov-ferber.ru/catalog/product/ustojchivy-k-budushemu/,1084.0,True,25.0
+218,"Думай, решай, управляй!",https://www.mann-ivanov-ferber.ru/catalog/product/dumaj-reshaj-upravlyaj/,,False,86.0
+219,Сложные решения,https://www.mann-ivanov-ferber.ru/catalog/product/slozhnye-resheniya/,,False,25.0
+220,Вызов лидерства,https://www.mann-ivanov-ferber.ru/catalog/product/vyzov-liderstva/,,False,25.0
+221,Бизнес-модели для команд,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-modeli-dlya-komand/,,False,25.0
+222,Сид Мейер: Жизнь в мире компьютерных игр,https://www.mann-ivanov-ferber.ru/catalog/product/sid-mejer-zhizn-v-mire-kompyuternyh-igr/,,False,25.0
+223,Магия утра для предпринимателей,https://www.mann-ivanov-ferber.ru/catalog/product/magiya-utra-dlya-predprinimatelej/,,False,25.0
+224,Змеи в костюмах,https://www.mann-ivanov-ferber.ru/catalog/product/zmei-v-kostyumah/,,False,25.0
+225,"Будущее быстрее, чем вы думаете",https://www.mann-ivanov-ferber.ru/catalog/product/budushee-bystree-chem-vy-dumaete/,,False,25.0
+226,Гуманократия,https://www.mann-ivanov-ferber.ru/catalog/product/gumanokratiya/,,False,25.0
+227,Основы Python,https://www.mann-ivanov-ferber.ru/catalog/product/osnovy-python/,605.0,True,55.0
+228,Кибербезопасность,https://www.mann-ivanov-ferber.ru/catalog/product/kiberbezopasnost/,,False,25.0
+229,От хорошего к великому. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/ot-horoshego-k-velikomu-poketbuk/,,False,
+230,Сложные подчиненные. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/slozhnye-podchinennye-poketbuk/,,False,
+231,Цели и ключевые результаты,https://www.mann-ivanov-ferber.ru/catalog/product/celi-i-klyuchevye-rezultaty/,,False,25.0
+232,Пионеры Кремниевой долины,https://www.mann-ivanov-ferber.ru/catalog/product/pionery-kremnievoj-doliny/,100.0,True,94.0
+233,"Мы - то, что мы делаем",https://www.mann-ivanov-ferber.ru/catalog/product/my-to-chto-my-delaem/,,False,25.0
+234,Меняемся на работе,https://www.mann-ivanov-ferber.ru/catalog/product/menyaemsya-na-rabote/,,False,25.0
+235,Цифровая трансформация,https://www.mann-ivanov-ferber.ru/catalog/product/cifrovaya-transformaciya/,,False,25.0
+236,Сложные подчиненные,https://www.mann-ivanov-ferber.ru/catalog/product/slozhnye-podchinennye/,971.0,True,25.0
+237,Лидер будущего,https://www.mann-ivanov-ferber.ru/catalog/product/lider-budushego/,,False,25.0
+238,Большие долговые кризисы,https://www.mann-ivanov-ferber.ru/catalog/product/bolshie-dolgovye-krizisy/,,False,25.0
+239,Вооружение отделов продаж,https://www.mann-ivanov-ferber.ru/catalog/product/vooruzhenie-otdelov-prodazh/,,False,25.0
+240,Это норм! Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/eto-norm-podarochnyj-komplekt/,,False,25.0
+241,Трудные диалоги,https://www.mann-ivanov-ferber.ru/catalog/product/trudnie_dialogi/,,False,25.0
+242,Remote. Офис не обязателен,https://www.mann-ivanov-ferber.ru/catalog/product/remote-office-not-required/,,False,25.0
+243,Никаких правил,https://www.mann-ivanov-ferber.ru/catalog/product/nikakih-pravil/,,False,25.0
+244,"Хорошая, плохая, продающая",https://www.mann-ivanov-ferber.ru/catalog/product/horoshaya-plohaya-prodayushaya/,,False,25.0
+245,Эффективный или мертвый,https://www.mann-ivanov-ferber.ru/catalog/product/effektivnyj-ili-mertvyj/,,False,25.0
+246,Управляя компаниями будущего,https://www.mann-ivanov-ferber.ru/catalog/product/full-spectrum-thinking/,934.0,True,25.0
+247,IPO и SPO,https://www.mann-ivanov-ferber.ru/catalog/product/ipo-i-spo/,,False,25.0
+248,Как разговаривать с мудаками. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/kak-razgovarivat-s-mudakami-poketbuk/,,False,
+249,Не работайте с мудаками. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/ne-rabotajte-s-mudakami-poketbuk/,,False,
+250,Чек-лист гения,https://www.mann-ivanov-ferber.ru/catalog/product/chek-list-geniya/,,False,25.0
+251,Та самая управляющая компания для девелопера,https://www.mann-ivanov-ferber.ru/catalog/product/ta-samaya-upravlyayushaya-kompaniya-dlya-developera/,,False,25.0
+252,Как создать модный бренд,https://www.mann-ivanov-ferber.ru/catalog/product/kak-sozdat-modnyj-brend/,,False,25.0
+253,Выйди из зоны комфорта. Измени свою жизнь. Покетбук,https://www.mann-ivanov-ferber.ru/catalog/product/vyjdi-iz-zony-komforta-izmeni-svoyu-zhizn-poketbuk/,,False,25.0
+254,Умение слушать осознанно,https://www.mann-ivanov-ferber.ru/catalog/product/umenie-slushat-osoznanno/,,False,25.0
+255,Специальный секретный подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/specialnij-sekretnij-podarochnij-komplekt/,,False,25.0
+256,Стратегия совершенства,https://www.mann-ivanov-ferber.ru/catalog/product/strategiya-sovershenstva/,,False,25.0
+257,Мышление лидера,https://www.mann-ivanov-ferber.ru/catalog/product/myshlenie-lidera/,,False,25.0
+258,Зона победы,https://www.mann-ivanov-ferber.ru/catalog/product/zona-pobedy/,,False,25.0
+259,Услышать и понять,https://www.mann-ivanov-ferber.ru/catalog/product/uslyshat-i-ponyat/,,False,25.0
+260,Исследование трендов,https://www.mann-ivanov-ferber.ru/catalog/product/issledovanie-trendov/,,False,25.0
+261,Фасилитация на практике,https://www.mann-ivanov-ferber.ru/catalog/product/fasilitacziya-na-praktike/,,False,25.0
+262,Интегральный коучинг,https://www.mann-ivanov-ferber.ru/catalog/product/integralnyj-kouching/,,False,25.0
+263,Rework,https://www.mann-ivanov-ferber.ru/catalog/product/rework1/,,False,25.0
+264,Большая четверка,https://www.mann-ivanov-ferber.ru/catalog/product/bolshaya-chetverka/,,False,25.0
+265,Вдохновленные,https://www.mann-ivanov-ferber.ru/catalog/product/vdoxnovlennyie/,,False,25.0
+266,Робким мечтам здесь не место,https://www.mann-ivanov-ferber.ru/catalog/product/robkim-mechtam-zdes-ne-mesto/,,False,91.0
+267,Искусственный интеллект на практике,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvennyj-intellekt-na-praktike/,,False,25.0
+268,Суперобучение,https://www.mann-ivanov-ferber.ru/catalog/product/superobuchenie/,,False,
+269,Визуализируйте работу,https://www.mann-ivanov-ferber.ru/catalog/product/vizualizirujte-rabotu/,,False,25.0
+270,Тим Кук,https://www.mann-ivanov-ferber.ru/catalog/product/tim-kuk/,,False,25.0
+271,Мастер аргумента,https://www.mann-ivanov-ferber.ru/catalog/product/master-argumenta/,,False,25.0
+272,Я создала бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/ya-sozdala-biznes/,200.0,True,86.0
+273,Ретроспектива в Agile,https://www.mann-ivanov-ferber.ru/catalog/product/retrospektiva-v-agile/,,False,25.0
+274,Классика бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/klassika-biznesa/,,False,25.0
+275,Основы глубокого обучения,https://www.mann-ivanov-ferber.ru/catalog/product/osnovyi-glubokogo-obucheniya/,,False,25.0
+276,Бизнес по чуть-чуть. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-po-chut-chut-podarochnyj-komplekt/,,False,25.0
+277,Искусство действия,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvo-dejstviya/,,False,25.0
+278,Бизнесхак на каждый день 2.0 (c автографом автора),https://www.mann-ivanov-ferber.ru/catalog/product/bizneshak-na-kazhdyj-den-20-c-avtografom/,,False,
+279,Соединяя точки,https://www.mann-ivanov-ferber.ru/catalog/product/soedinyaya-tochki/,,False,25.0
+280,Сырок,https://www.mann-ivanov-ferber.ru/catalog/product/syrok/,,False,25.0
+281,Сила Шакти,https://www.mann-ivanov-ferber.ru/catalog/product/cila-shakti/,,False,25.0
+282,Принципы лидера,https://www.mann-ivanov-ferber.ru/catalog/product/princzipyi-lidera/,,False,25.0
+283,Бизнес по чуть-чуть,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-po-chut-chut/,100.0,True,94.0
+284,Как управлять хаосом и креативными эгоистами,https://www.mann-ivanov-ferber.ru/catalog/product/kak-upravlyat-xaosom-i-kreativnyimi-egoistami/,,False,25.0
+285,100 ключевых моделей и концепций управления,https://www.mann-ivanov-ferber.ru/catalog/product/100-klyuchevyix-modelej-i-konczepczij-upravleniya/,,False,25.0
+286,Как стать отличным руководителем,https://www.mann-ivanov-ferber.ru/catalog/product/kak-stat-otlichnyim-rukovoditelem/,,False,25.0
+287,Магия утра для высоких продаж,https://www.mann-ivanov-ferber.ru/catalog/product/magiya-utra-dlya-vyisokix-prodazh/,,False,25.0
+288,Сделано,https://www.mann-ivanov-ferber.ru/catalog/product/sdelano/,,False,25.0
+289,Искусственный интеллект на службе бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvennyij-intellekt-na-sluzhbe-biznesa/,,False,25.0
+290,Основы Теории U,https://www.mann-ivanov-ferber.ru/catalog/product/osnovy-teorii-u/,,False,25.0
+291,Scrum без ошибок,https://www.mann-ivanov-ferber.ru/catalog/product/scrum-bez-oshibok/,,False,25.0
+292,Путь бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/put-biznesa/,,False,25.0
+293,Коннектография,https://www.mann-ivanov-ferber.ru/catalog/product/konnektografiya/,,False,25.0
+294,"10 героев вашего бизнеса, которые приведут компанию к успеху",https://www.mann-ivanov-ferber.ru/catalog/product/desyat-geroev-vashego-biznesa/,,False,25.0
+295,Бизнесхак на каждый день 2.0,https://www.mann-ivanov-ferber.ru/catalog/product/bizneshak-na-kazhdyj-den-20/,,False,25.0
+296,"50 изобретений, которые создали современную экономику",https://www.mann-ivanov-ferber.ru/catalog/product/50-izobretenij/,,False,25.0
+297,Спасите мой бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/spasite-moj-biznes/,100.0,True,93.0
+298,Хватит гадать!,https://www.mann-ivanov-ferber.ru/catalog/product/hvatit-gadat/,1009.0,True,25.0
+299,Эмоциональная смелость,https://www.mann-ivanov-ferber.ru/catalog/product/emoczionalnaya-smelost/,,False,25.0
+300,Откровения оратора,https://www.mann-ivanov-ferber.ru/catalog/product/otkroveniya-oratora/,,False,25.0
+301,Девелопер и риелтор,https://www.mann-ivanov-ferber.ru/catalog/product/developer-i-rieltor/,,False,25.0
+302,Вопросы — это ответы,https://www.mann-ivanov-ferber.ru/catalog/product/voprosy-eto-otvety/,,False,25.0
+303,Сверхдержавы искусственного интеллекта,https://www.mann-ivanov-ferber.ru/catalog/product/sverhderzhavy-iskusstvennogo-intellekta/,,False,25.0
+304,Стратегия голубого океана: избранные статьи,https://www.mann-ivanov-ferber.ru/catalog/product/strategiya-golubogo-okeana-izbrannye-stati/,,False,25.0
+305,Исследование действием,https://www.mann-ivanov-ferber.ru/catalog/product/issledovanie-dejstviem/,,False,25.0
+306,Гений бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/genij-biznesa/,,False,25.0
+307,Заходит экономист в публичный дом,https://www.mann-ivanov-ferber.ru/catalog/product/zahodit-ekonomist-v-publichnyj-dom/,,False,25.0
+308,Семь преобразующих языков,https://www.mann-ivanov-ferber.ru/catalog/product/sem-preobrazuyushhix-yazyikov/,,False,25.0
+309,Лидеры продукта,https://www.mann-ivanov-ferber.ru/catalog/product/lideryi-produkta/,,False,25.0
+310,Магия утра для писателей,https://www.mann-ivanov-ferber.ru/catalog/product/magiya-utra-dlya-pisatelej/,200.0,True,85.0
+311,Вы приняты!,https://www.mann-ivanov-ferber.ru/catalog/product/vy-prinyaty/,,False,25.0
+312,Идеальный командный игрок,https://www.mann-ivanov-ferber.ru/catalog/product/idealnyij-komandnyij-igrok/,,False,25.0
+313,Человек + машина,https://www.mann-ivanov-ferber.ru/catalog/product/chelovek-mashina/,,False,25.0
+314,По большому счету,https://www.mann-ivanov-ferber.ru/catalog/product/po-bolshomu-schetu/,,False,25.0
+315,Бизнес на свои,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-na-svoi/,,False,25.0
+316,Руководители-чемпионы,https://www.mann-ivanov-ferber.ru/catalog/product/rukovoditeli-chempiony/,,False,25.0
+317,Магия утра для финансовой свободы,https://www.mann-ivanov-ferber.ru/catalog/product/magiya-utra-dlya-finansovoj-svobody/,,False,25.0
+318,Не сходите с ума на работе,https://www.mann-ivanov-ferber.ru/catalog/product/ne-shodite-s-uma-na-rabote/,,False,
+319,Встань и скажи,https://www.mann-ivanov-ferber.ru/catalog/product/vstan-i-skazhi/,,False,25.0
+320,Эпоха Agile,https://www.mann-ivanov-ferber.ru/catalog/product/epoha-agile/,,False,25.0
+321,Подай идею,https://www.mann-ivanov-ferber.ru/catalog/product/podaj-ideyu/,,False,25.0
+322,"Краткая история денег, или Все, что нужно знать о биткоине",https://www.mann-ivanov-ferber.ru/catalog/product/kratkaya-istoriya-deneg/,,False,25.0
+323,"Как создать продукт, который полюбят",https://www.mann-ivanov-ferber.ru/catalog/product/kak-sozdat-produkt-kotoryj-polyubyat/,,False,25.0
+324,"Нельзя, но можно",https://www.mann-ivanov-ferber.ru/catalog/product/nelzya-no-mozhno/,150.0,True,90.0
+325,Укрощение тигров,https://www.mann-ivanov-ferber.ru/catalog/product/ukroshenie-tigrov/,,False,25.0
+326,Креатив по правилам,https://www.mann-ivanov-ferber.ru/catalog/product/kreativ-po-pravilam/,,False,25.0
+327,Как создать сайт,https://www.mann-ivanov-ferber.ru/catalog/product/kak-sozdat-sajt/,,False,25.0
+328,Привычки лидера,https://www.mann-ivanov-ferber.ru/catalog/product/privychki-lidera/,,False,25.0
+329,Agile-тестирование,https://www.mann-ivanov-ferber.ru/catalog/product/agile-testirovanie/,,False,25.0
+330,Эволюция Haier,https://www.mann-ivanov-ferber.ru/catalog/product/evolyuciya-haier/,,False,25.0
+331,Помощь,https://www.mann-ivanov-ferber.ru/catalog/product/pomosh/,150.0,True,88.0
+332,Измеряйте самое важное,https://www.mann-ivanov-ferber.ru/catalog/product/izmeryajte-samoe-vazhnoe/,,False,25.0
+333,Цифровой человек,https://www.mann-ivanov-ferber.ru/catalog/product/cifrovoj-chelovek/,,False,25.0
+334,Принципы. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/principy-podarochnyj-komplekt/,,False,25.0
+335,"Машина, платформа, толпа",https://www.mann-ivanov-ferber.ru/catalog/product/mashina-platforma-tolpa/,,False,25.0
+336,Теория U,https://www.mann-ivanov-ferber.ru/catalog/product/teoriya-u/,,False,25.0
+337,Сила эмоционального интеллекта,https://www.mann-ivanov-ferber.ru/catalog/product/ssila-emocionalnogo-intellekta/,,False,25.0
+338,Голые деньги,https://www.mann-ivanov-ferber.ru/catalog/product/golyie-dengi/,,False,25.0
+339,Руководство по DevOps,https://www.mann-ivanov-ferber.ru/catalog/product/rukovodstvo-po-devops/,,False,
+340,Рисовый штурм в карточках,https://www.mann-ivanov-ferber.ru/catalog/product/risovyij-shturm-v-kartochkax/,,False,25.0
+341,Машина правды,https://www.mann-ivanov-ferber.ru/catalog/product/mashina-pravdyi/,1196.0,True,25.0
+342,Без ярлыков,https://www.mann-ivanov-ferber.ru/catalog/product/bez-yarlyikov/,,False,25.0
+343,Креативное агентство,,500.0,True,86.0
+344,"Стройка, которая продает",https://www.mann-ivanov-ferber.ru/catalog/product/strojka-kotoraya-prodaet/,,False,25.0
+345,Переход к голубому океану,https://www.mann-ivanov-ferber.ru/catalog/product/perexod-k-golubomu-okeanu/,,False,25.0
+346,Руководитель проектов,https://www.mann-ivanov-ferber.ru/catalog/product/rukovoditel-proektov/,,False,25.0
+347,Охотник за идеями,https://www.mann-ivanov-ferber.ru/catalog/product/oxotnik-za-ideyami/,,False,25.0
+348,Лидерство и самообман,https://www.mann-ivanov-ferber.ru/catalog/product/liderstvo-i-samoobman/,,False,25.0
+349,Обновить страницу,https://www.mann-ivanov-ferber.ru/catalog/product/obnovit-straniczu/,100.0,True,95.0
+350,Вместе быстрее,https://www.mann-ivanov-ferber.ru/catalog/product/vmeste-byistree/,,False,25.0
+351,Пятая дисциплина,https://www.mann-ivanov-ferber.ru/catalog/product/pyataya-discziplina/,,False,25.0
+352,И ботаники делают бизнес 1+2,https://www.mann-ivanov-ferber.ru/catalog/product/i_botaniki_delayut_biznes_2/,,False,25.0
+353,Управление полярностями,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-polyarnostyami/,,False,25.0
+354,Как найти деньги для вашего бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/chastnyie-dengi-dlya-vashego-biznesa/,,False,25.0
+355,Как выжить среди мудаков,https://www.mann-ivanov-ferber.ru/catalog/product/kak-vyizhit-sredi-mudakov/,,False,25.0
+356,Реальность под вопросом,https://www.mann-ivanov-ferber.ru/catalog/product/realnost-pod-voprosom/,,False,25.0
+357,От разработчика до руководителя,https://www.mann-ivanov-ferber.ru/catalog/product/ot-razrabotchika-do-rukovoditelya/,,False,25.0
+358,В команде с врагом,https://www.mann-ivanov-ferber.ru/catalog/product/v-komande-s-vragom/,,False,25.0
+359,"Рисуй, чтобы победить",https://www.mann-ivanov-ferber.ru/catalog/product/risuj/,,False,25.0
+360,Путь скрам-мастера,https://www.mann-ivanov-ferber.ru/catalog/product/put-skram-mastera/,,False,25.0
+361,Основы проектного менеджмента,https://www.mann-ivanov-ferber.ru/catalog/product/osnovyi-proektnogo-menedzhmenta/,,False,25.0
+362,Победи свой страх,https://www.mann-ivanov-ferber.ru/catalog/product/pobedi-svoj-strax/,,False,25.0
+363,Поколение Z на работе,https://www.mann-ivanov-ferber.ru/catalog/product/pokolenie-z-na-rabote/,,False,25.0
+364,Swift для детей,https://www.mann-ivanov-ferber.ru/catalog/product/swift-dlya-detej/,1346.0,True,25.0
+365,Конфликт — это подарок,https://www.mann-ivanov-ferber.ru/catalog/product/konflikt-eto-podarok/,,False,25.0
+366,Вдохновляющий лидер,https://www.mann-ivanov-ferber.ru/catalog/product/vdoxnovlyayushhij-lider/,,False,25.0
+367,ValueWeb,https://www.mann-ivanov-ferber.ru/catalog/product/valueweb/,,False,25.0
+368,Выдающийся лидер,https://www.mann-ivanov-ferber.ru/catalog/product/vydayushiysya_lider/,,False,25.0
+369,Максимально полезный ежедневник,https://www.mann-ivanov-ferber.ru/catalog/product/maksimalno-poleznyij-ezhednevnik/,,False,25.0
+370,Эмоциональный интеллект для менеджеров проектов,https://www.mann-ivanov-ferber.ru/catalog/product/emoczionalnyij-intellekt-dlya-menedzhera-proektov/,,False,25.0
+371,Больше чем бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/ya-pomnyu-vseh-kto-mne-kogda-to-ne-perezvonil/,1121.0,True,25.0
+372,Коучинг agile-команд,https://www.mann-ivanov-ferber.ru/catalog/product/kouching-agile-komand/,,False,25.0
+373,Стратегические игры,https://www.mann-ivanov-ferber.ru/catalog/product/strategicheskie-igryi/,,False,25.0
+374,Ген директора,https://www.mann-ivanov-ferber.ru/catalog/product/gen-direktora/,971.0,True,25.0
+375,Просто гениально,https://www.mann-ivanov-ferber.ru/catalog/product/prosto-genialno/,,False,25.0
+376,Что не так в здравоохранении?,https://www.mann-ivanov-ferber.ru/catalog/product/chto-ne-tak-v-zdravooxranenii/,,False,25.0
+377,Коллаборация,https://www.mann-ivanov-ferber.ru/catalog/product/kollaboracziya/,,False,25.0
+378,Суперпотребители,https://www.mann-ivanov-ferber.ru/catalog/product/superpotrebiteli/,100.0,True,94.0
+379,Инструменты маркетинга для отдела продаж,https://www.mann-ivanov-ferber.ru/catalog/product/marketingovyij-chemodanchik/,,False,25.0
+380,"Чему я научился, потеряв миллион долларов",https://www.mann-ivanov-ferber.ru/catalog/product/chemu-ya-nauchilsya-poteryav-million-dollarov/,,False,25.0
+381,Та самая книга для девелопера,https://www.mann-ivanov-ferber.ru/catalog/product/ta-samaya-kniga-developera/,,False,
+382,Новые размышления о политике,https://www.mann-ivanov-ferber.ru/catalog/product/novye-razmyshleniya-o-politike/,,False,25.0
+383,Аналитическая культура,https://www.mann-ivanov-ferber.ru/catalog/product/analiticheskaya-kultura/,,False,25.0
+384,Привычка работать вместе,https://www.mann-ivanov-ferber.ru/catalog/product/privyichka-rabotat-vmeste/,,False,25.0
+385,Меня никто не понимает!,https://www.mann-ivanov-ferber.ru/catalog/product/menya_nikto_ne_ponimaet!/,,False,25.0
+386,От шелка до кремния,https://www.mann-ivanov-ferber.ru/catalog/product/ot-shelka-do-kremniya/,,False,25.0
+387,Несведущий маэстро,https://www.mann-ivanov-ferber.ru/catalog/product/nesvedushhij_maestro/,,False,25.0
+388,Гибкий ум,https://www.mann-ivanov-ferber.ru/catalog/product/gibkij_um/,,False,25.0
+389,Бережливое производство + шесть сигм в сфере услуг,https://www.mann-ivanov-ferber.ru/catalog/product/berelivoe/,,False,25.0
+390,Открывая организации будущего,https://www.mann-ivanov-ferber.ru/catalog/product/otkryivaya-organizaczii-budushhego-illyustrirovannoe-puteshestvie/,,False,25.0
+391,Автоматический покупатель,https://www.mann-ivanov-ferber.ru/catalog/product/avtomaticheskij-pokupatel/,,False,25.0
+392,Почему. Руководство по поиску причин и принятию решений,https://www.mann-ivanov-ferber.ru/catalog/product/pochemu-rukovodstvo/,,False,25.0
+393,Постигая Agile,https://www.mann-ivanov-ferber.ru/catalog/product/postigaya-agile/,,False,25.0
+394,Голая экономика,https://www.mann-ivanov-ferber.ru/catalog/product/golaya-ekonomika/,,False,25.0
+395,Работа в радость,https://www.mann-ivanov-ferber.ru/catalog/product/rabota-v-radost/,,False,25.0
+396,Кто,https://www.mann-ivanov-ferber.ru/catalog/product/kto/,,False,25.0
+397,Открытое мышление,https://www.mann-ivanov-ferber.ru/catalog/product/otkryitoe-myishlenie/,,False,25.0
+398,Софт за 30 дней,https://www.mann-ivanov-ferber.ru/catalog/product/soft-za-30-dnej/,,False,86.0
+399,Совещания по Адизесу,https://www.mann-ivanov-ferber.ru/catalog/product/soveshhaniya-po-adizesu/,,False,25.0
+400,На крючке,https://www.mann-ivanov-ferber.ru/catalog/product/pokupatel_na_kryuchke/,,False,25.0
+401,Заряженные на результат,https://www.mann-ivanov-ferber.ru/catalog/product/zaryazhennyie-na-rezultat/,,False,25.0
+402,Человек решающий,https://www.mann-ivanov-ferber.ru/catalog/product/chelovek-reshayushhij/,,False,25.0
+403,Python для детей,https://www.mann-ivanov-ferber.ru/catalog/product/python-dlya-detej/,,False,25.0
+404,Стремление к расцвету,https://www.mann-ivanov-ferber.ru/catalog/product/stremlenie-k-rasczvetu/,,False,25.0
+405,Неизбежно,https://www.mann-ivanov-ferber.ru/catalog/product/neizbezhno/,,False,25.0
+406,Школа CEO,https://www.mann-ivanov-ferber.ru/catalog/product/shkola-ceo/,,False,25.0
+407,Неприятие перемен,https://www.mann-ivanov-ferber.ru/catalog/product/nepriyatie-peremen/,,False,25.0
+408,Канбан,https://www.mann-ivanov-ferber.ru/catalog/product/kanban/,,False,25.0
+409,"Смешать, но не взбалтывать",https://www.mann-ivanov-ferber.ru/catalog/product/smeshat-no-ne-vzbaltyvat/,,False,25.0
+410,Секретный подарочный комплект №2,https://www.mann-ivanov-ferber.ru/catalog/product/sekretnyij-podarochnyij-komplekt-2/,,False,25.0
+411,Управление на основе данных,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-na-osnove-dannyix/,,False,25.0
+412,Джедаю продуктивности. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/dzhedayu-produktivnosti-podarochnyij-komplekt/,,False,25.0
+413,Книга продаж девелопера,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-prodazh-developera/,,False,25.0
+414,Не всем достанется приз,https://www.mann-ivanov-ferber.ru/catalog/product/ne-vsem-dostanetsya-priz/,,False,25.0
+415,Минуту внимания,https://www.mann-ivanov-ferber.ru/catalog/product/minutu-vnimaniya/,,False,25.0
+416,Scratch для детей,https://www.mann-ivanov-ferber.ru/catalog/product/scratch-dlya-detej/,,False,25.0
+417,Бизнесхак на каждый день,https://www.mann-ivanov-ferber.ru/catalog/product/biznesxak-na-kazhdyij-den/,,False,25.0
+418,45 татуировок продавана,https://www.mann-ivanov-ferber.ru/catalog/product/tatuirovki-prodavana/,971.0,True,25.0
+419,Как разговаривать с мудаками,https://www.mann-ivanov-ferber.ru/catalog/product/kak-razgovarivat-s-mudakami/,859.0,True,25.0
+420,Номеру 1. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/nomeru-1-podarochnyij-komplekt/,,False,
+421,45 татуировок продавана. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/45-tatuirovok-prodavana-podarochnyij-komplekt/,,False,25.0
+422,Как растут бренды,https://www.mann-ivanov-ferber.ru/catalog/product/kak-rastut-brendyi/,,False,25.0
+423,Лидер и племя,https://www.mann-ivanov-ferber.ru/catalog/product/lider-i-plemya/,1084.0,True,25.0
+424,Джедайские техники. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/dzhedajskie-texniki-podarochnyij-komplekt/,,False,25.0
+425,Супермен по привычке. Подарочный комплект,https://www.mann-ivanov-ferber.ru/catalog/product/supermen-po-privyichke-podarochnyij-komplekt/,,False,25.0
+426,Культура для каждого,https://www.mann-ivanov-ferber.ru/catalog/product/kultura-dlya-kazhdogo/,,False,25.0
+427,Управление продуктом в Scrum,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-produktom-v-scrum/,,False,25.0
+428,Со мной хотят общаться,https://www.mann-ivanov-ferber.ru/catalog/product/so-mnoj-xotyat-obshhatsya/,,False,25.0
+429,"Прыжок в мечту, или Продажи в B2B",https://www.mann-ivanov-ferber.ru/catalog/product/pryzhok-v-mechtu-ili-prodazhi-v-b2b/,,False,25.0
+430,Мастер историй,https://www.mann-ivanov-ferber.ru/catalog/product/master-istorij/,,False,25.0
+431,Уроки лидерства,https://www.mann-ivanov-ferber.ru/catalog/product/uroki-liderstva/,,False,25.0
+432,Фондовый рынок США для начинающих инвесторов,https://www.mann-ivanov-ferber.ru/catalog/product/fondovyij-ryinok-ssha-dlya-nachinayushhego-investora/,,False,25.0
+433,У них так принято,https://www.mann-ivanov-ferber.ru/catalog/product/u-nih-tak-prinyato/,,False,25.0
+434,О самом важном,https://www.mann-ivanov-ferber.ru/catalog/product/o-samom-vazhnom/,,False,
+435,Евангелист бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/evangelist-biznesa/,,False,25.0
+436,Новые размышления о менеджменте,https://www.mann-ivanov-ferber.ru/catalog/product/novye-razmyshleniya-o-menedzhmente/,,False,25.0
+437,Как все испортить и разорить бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/kak-vse-isportit-i-razorit-biznes/,,False,25.0
+438,Рекрутинг на 100%,https://www.mann-ivanov-ferber.ru/catalog/product/rekruting-na-100/,,False,25.0
+439,Смерть от совещаний,https://www.mann-ivanov-ferber.ru/catalog/product/smert-ot-soveshhanij/,,False,25.0
+440,Дельфины капитализма,https://www.mann-ivanov-ferber.ru/catalog/product/delfinyi-kapitalizma/,,False,25.0
+441,Однажды не в Америке,https://www.mann-ivanov-ferber.ru/catalog/product/odnazhdyi-ne-v-amerike/,,False,25.0
+442,Психология переговоров,https://www.mann-ivanov-ferber.ru/catalog/product/psihologiya-peregovorov/,,False,
+443,Все начальники делают это,https://www.mann-ivanov-ferber.ru/catalog/product/27-problem-menedzhera/,,False,25.0
+444,Развитие бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/razvitie-biznesa/,,False,25.0
+445,Не очевидно,https://www.mann-ivanov-ferber.ru/catalog/product/ne-ochevidno/,,False,25.0
+446,Элементы власти,https://www.mann-ivanov-ferber.ru/catalog/product/elementi_vlasti/,,False,
+447,Искусство проведения мероприятий,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvo-provedeniya-meropriyatij/,,False,25.0
+448,Голая статистика,https://www.mann-ivanov-ferber.ru/catalog/product/golaya-statistika/,,False,25.0
+449,Экспресс-маркетинг,https://www.mann-ivanov-ferber.ru/catalog/product/bystryj-marketing/,,False,25.0
+450,Менеджмент,https://www.mann-ivanov-ferber.ru/catalog/product/management/,,False,25.0
+451,Полная вовлеченность,https://www.mann-ivanov-ferber.ru/catalog/product/polnaya-vovlechennost/,,False,
+452,Вместо MBA,https://www.mann-ivanov-ferber.ru/catalog/product/vmesto-mba/,,False,
+453,Лабиринты стратегии,https://www.mann-ivanov-ferber.ru/catalog/product/labirinty-strategii/,,False,25.0
+454,Согласовано!,https://www.mann-ivanov-ferber.ru/catalog/product/soglasovano/,,False,25.0
+455,Быть начальником — это нормально,https://www.mann-ivanov-ferber.ru/catalog/product/byt-nachalnikom-eto-normalno/,,False,25.0
+456,Искусство стратегии,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvo-strategii/,,False,25.0
+457,Креативный класс,https://www.mann-ivanov-ferber.ru/catalog/product/kreativnyj-klass/,,False,25.0
+458,Эпоха криптовалют,https://www.mann-ivanov-ferber.ru/catalog/product/epoxa-kriptovalyut/,,False,25.0
+459,Революция платформ,https://www.mann-ivanov-ferber.ru/catalog/product/revolyucziya-platform/,,False,25.0
+460,"Сервис, который приносит прибыль",https://www.mann-ivanov-ferber.ru/catalog/product/loyalnost-na-praktike/,,False,
+461,Следующий уровень,https://www.mann-ivanov-ferber.ru/catalog/product/sleduyushij-uroven/,,False,25.0
+462,Бизнес как игра,https://www.mann-ivanov-ferber.ru/catalog/product/biznes-kak-igra/,,False,25.0
+463,Размышления о менеджменте,https://www.mann-ivanov-ferber.ru/catalog/product/razmyshlenija-o-menedzhmente/,,False,25.0
+464,Как привести дела в порядок,https://www.mann-ivanov-ferber.ru/catalog/product/gettingthingsdone/,934.0,True,25.0
+465,Тайм-менеджмент,https://www.mann-ivanov-ferber.ru/catalog/product/tajm-menedzhment/,,False,25.0
+466,Открывая организации будущего,https://www.mann-ivanov-ferber.ru/catalog/product/novyj-vzglyad-na-organizacii/,,False,25.0
+467,Окружи себя лучшими,https://www.mann-ivanov-ferber.ru/catalog/product/snachala-kto-potom-chto/,,False,25.0
+468,Госслужба на 100%,https://www.mann-ivanov-ferber.ru/catalog/product/gossluzhba-na-100/,,False,25.0
+469,Почему не все любят ходить на работу,https://www.mann-ivanov-ferber.ru/catalog/product/pochemu-ne-vse-lyubyat-xodit-na-rabotu/,,False,25.0
+470,Scrum,https://www.mann-ivanov-ferber.ru/catalog/product/scrum/,,False,25.0
+471,Убеждение,https://www.mann-ivanov-ferber.ru/catalog/product/ubezhdenie/,,False,25.0
+472,Как управляют лучшие,https://www.mann-ivanov-ferber.ru/catalog/product/kak-upravlyayut-luchshie/,,False,25.0
+473,До последнего квадратного метра,https://www.mann-ivanov-ferber.ru/catalog/product/do-poslednego-kvadratnogo-metra/,,False,25.0
+474,Мечта о «Тройке»,https://www.mann-ivanov-ferber.ru/catalog/product/mechta-o-trojke/,,False,
+475,Работа рулит!,https://www.mann-ivanov-ferber.ru/catalog/product/rabota-rulit/,,False,25.0
+476,Продавец нового времени,https://www.mann-ivanov-ferber.ru/catalog/product/prodavec-novogo-vremeni/,,False,25.0
+477,Менеджерами не рождаются,https://www.mann-ivanov-ferber.ru/catalog/product/menedzhery-vy-menja-slyshite/,,False,25.0
+478,Нанимай с головой,https://www.mann-ivanov-ferber.ru/catalog/product/nanimaj_s_golovoj/,,False,
+479,Аудит продаж,https://www.mann-ivanov-ferber.ru/catalog/product/audit-prodazh/,,False,25.0
+480,Найди ментора. Персональная стратегия,https://www.mann-ivanov-ferber.ru/catalog/product/naidi-mentora-personalnaia-strategiia/,1046.0,True,25.0
+481,Zag,https://www.mann-ivanov-ferber.ru/catalog/product/otlichajtes/,,False,25.0
+482,Сознательный капитализм,https://www.mann-ivanov-ferber.ru/catalog/product/soznatelnij_kapitalizm/,,False,25.0
+483,Проактивные продажи,https://www.mann-ivanov-ferber.ru/catalog/product/proaktivnye-prodazhi/,,False,
+484,Не работайте с мудаками,https://www.mann-ivanov-ferber.ru/catalog/product/rabota_bez_vreditelej/,,False,25.0
+485,Управление в эпоху кризиса,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-v-jepohu-krizisa/,,False,
+486,Школа B2B-продаж,https://www.mann-ivanov-ferber.ru/catalog/product/shkola-b2b-prodazh/,,False,
+487,Гибкие продажи,https://www.mann-ivanov-ferber.ru/catalog/product/gibkie-prodazhi/,,False,25.0
+488,Карандаш надежды,https://www.mann-ivanov-ferber.ru/catalog/product/karandash-nadezhdy/,,False,25.0
+489,Слушать нельзя указывать,https://www.mann-ivanov-ferber.ru/catalog/product/slushat-nelzya-ukazyvat/,,False,25.0
+490,Всемирная история кадровой индустрии,https://www.mann-ivanov-ferber.ru/catalog/product/vsemirnaja-istorija-kadrovoj-industrii/,,False,
+491,Методология Адизеса,https://www.mann-ivanov-ferber.ru/catalog/product/metodologiya-adizesa/,,False,25.0
+492,Кризис — это возможность,https://www.mann-ivanov-ferber.ru/catalog/product/krizis-eto-vozmozhnost/,,False,25.0
+493,Генерация прорывных идей в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/generaciya-proryvnyh-idej-v-biznese/,,False,25.0
+494,В здоровом бизнесе — здоровый дух,https://www.mann-ivanov-ferber.ru/catalog/product/v-zdorovom-biznese-zdorovyj-duh/,,False,25.0
+495,Надежная база,https://www.mann-ivanov-ferber.ru/catalog/product/fundament-liderstva/,,False,25.0
+496,Хороший рост — плохой рост,https://www.mann-ivanov-ferber.ru/catalog/product/masshtabirovanie_biznesa/,,False,25.0
+497,От застоя к росту,https://www.mann-ivanov-ferber.ru/catalog/product/ot-zastoya-k-rostu/,,False,25.0
+498,Путь торговли,https://www.mann-ivanov-ferber.ru/catalog/product/put-torgovli/,,False,25.0
+499,Дневник хеджера,https://www.mann-ivanov-ferber.ru/catalog/product/dnevnik_hedzhera/,,False,
+500,"Великие, а не большие",https://www.mann-ivanov-ferber.ru/catalog/product/nebolshie_giganti/,,False,25.0
+501,Практика менеджмента,https://www.mann-ivanov-ferber.ru/catalog/product/praktika_menedzhmenta/,,False,25.0
+502,Большая игра в бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/biznes_eto_igra/,,False,25.0
+503,Конструктор делового письма,https://www.mann-ivanov-ferber.ru/catalog/product/periodicheskaya_sistema_delovoj_perepiski/,,False,
+504,Размещение акций,https://www.mann-ivanov-ferber.ru/catalog/product/razmeshhenie-akcij/,,False,25.0
+505,Методика RAIN,https://www.mann-ivanov-ferber.ru/catalog/product/prodayushie_dialogi/,,False,25.0
+506,Бери и делай!,https://www.mann-ivanov-ferber.ru/catalog/product/marketing_bez_lishnix_slov/,,False,
+507,"Лидеры, которые изменили Россию",https://www.mann-ivanov-ferber.ru/catalog/product/lidery_kotorye_izmenili_rossiyu/,,False,25.0
+508,"Банкиры, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/bankiri_kotorie_izmenili_mir/,,False,25.0
+509,Разрыв шаблона,https://www.mann-ivanov-ferber.ru/catalog/product/tvorcheskoe_mishlenie/,,False,25.0
+510,Эмоциональный интеллект в переговорах,https://www.mann-ivanov-ferber.ru/catalog/product/emocii_v_peregovorah/,,False,25.0
+511,Властелины Doom,https://www.mann-ivanov-ferber.ru/catalog/product/vlasteliny-doom/,,False,25.0
+512,Пять ключевых вопросов Друкера,https://www.mann-ivanov-ferber.ru/catalog/product/pyat-klyuchevyh-voprosov-drukera/,,False,
+513,Путеводитель предпринимателя,https://www.mann-ivanov-ferber.ru/catalog/product/putevoditel_predrprinimatelya/,,False,25.0
+514,Утраченные секреты процветания,https://www.mann-ivanov-ferber.ru/catalog/product/utrachennye-sekrety-procvetaniya/,,False,25.0
+515,Больше добра — больше прибыли,https://www.mann-ivanov-ferber.ru/catalog/product/bolshe_dobra_bolshe_pribyli/,,False,25.0
+516,Теория игр,https://www.mann-ivanov-ferber.ru/catalog/product/strategicheskoe_mishlenie/,1196.0,True,25.0
+517,Ловушка времени,https://www.mann-ivanov-ferber.ru/catalog/product/lovushka_vremeni/,,False,25.0
+518,Автор бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/avtor_biznesa/,,False,25.0
+519,Персональный бренд: создание и продвижение,https://www.mann-ivanov-ferber.ru/catalog/product/personalnij_brend/,,False,
+520,Господь – мой брокер,https://www.mann-ivanov-ferber.ru/catalog/product/gospod_moj_broker/,,False,25.0
+521,Вовлекай и властвуй,https://www.mann-ivanov-ferber.ru/catalog/product/igrajte-i-pobezhdajte/,,False,25.0
+522,Профессиональный девелопмент недвижимости,https://www.mann-ivanov-ferber.ru/catalog/product/professionalnyj_development_nedvizhimosti/,,False,
+523,"Нефть: люди, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/neftyaniki_kotorye_izmenili_mir/,,False,25.0
+524,От кликов к продажам,https://www.mann-ivanov-ferber.ru/catalog/product/ot_klikov_k_prodazham/,,False,25.0
+525,Формула менеджмента,https://www.mann-ivanov-ferber.ru/catalog/product/formula_menedzhmenta/,,False,25.0
+526,Думай как дизайнер,https://www.mann-ivanov-ferber.ru/catalog/product/dizain_myshlenie_dlya_menegerov/,,False,25.0
+527,Цифровой банк,https://www.mann-ivanov-ferber.ru/catalog/product/cifrovoy_bank/,,False,
+528,Хорошие манеры и деловой этикет,https://www.mann-ivanov-ferber.ru/catalog/product/horoshie-manery-etiket/,,False,
+529,Запускаем инновации,https://www.mann-ivanov-ferber.ru/catalog/product/innovacii/,,False,25.0
+530,Пирамида эффективности,https://www.mann-ivanov-ferber.ru/catalog/product/maksimalnaya_produktivnost/,,False,25.0
+531,Джони Айв,https://www.mann-ivanov-ferber.ru/catalog/product/jony_ive/,,False,25.0
+532,Работа мечты,https://www.mann-ivanov-ferber.ru/catalog/product/rabota_mechti/,,False,25.0
+533,Начни с малого,https://www.mann-ivanov-ferber.ru/catalog/product/nachni_s_malogo/,,False,25.0
+534,"Меньше дел, больше жизни",https://www.mann-ivanov-ferber.ru/catalog/product/menshe_znachit_bolshe/,,False,25.0
+535,Укрощение больших данных,https://www.mann-ivanov-ferber.ru/catalog/product/ukroschenie_bolshih_dannyh/,,False,
+536,Не откладывай на завтра,https://www.mann-ivanov-ferber.ru/catalog/product/ne_otkladyvaj_na_zavtra/,,False,25.0
+537,Стартап без купюр,https://www.mann-ivanov-ferber.ru/catalog/product/startap_bez_kupur/,,False,25.0
+538,Иные продажи,https://www.mann-ivanov-ferber.ru/catalog/product/inye_prodazhi/,,False,25.0
+539,Системность во всем,https://www.mann-ivanov-ferber.ru/catalog/product/sistemnost_vo_vsem/,,False,25.0
+540,Долой продуктивность!,https://www.mann-ivanov-ferber.ru/catalog/product/vy_mozhete_byt_produktivnee/,,False,25.0
+541,Яндекс.Книга,https://www.mann-ivanov-ferber.ru/catalog/product/yandexbook/,,False,25.0
+542,Утерянное искусство красноречия,https://www.mann-ivanov-ferber.ru/catalog/product/uteryannoe_iskusstvo_krasnorechiya/,,False,25.0
+543,Успех в бизнесе (CD),https://www.mann-ivanov-ferber.ru/catalog/product/uspeh_v_biznese_cd/,,False,
+544,О чем говорят цифры,https://www.mann-ivanov-ferber.ru/catalog/product/o_chem_govoryat_cifry/,,False,25.0
+545,Управление жизненным циклом корпораций,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie_zhiznennym_ciklom_korporacii/,,False,25.0
+546,Переговоры,https://www.mann-ivanov-ferber.ru/catalog/product/peregovory/,,False,25.0
+547,Эффективность на работе,https://www.mann-ivanov-ferber.ru/catalog/product/effektivnost_na_rabote/,,False,25.0
+548,Управляя изменениями,https://www.mann-ivanov-ferber.ru/catalog/product/upravljaja_izmenenijami/,,False,25.0
+549,Мотивация,https://www.mann-ivanov-ferber.ru/catalog/product/motivacija/,,False,25.0
+550,Делегирование и управление,https://www.mann-ivanov-ferber.ru/catalog/product/delegirovanie_i_upravlenie/,,False,
+551,Искусство управлять,https://www.mann-ivanov-ferber.ru/catalog/product/iskusstvo_upravljat/,,False,25.0
+552,12 недель в году,https://www.mann-ivanov-ferber.ru/catalog/product/12_nedel_v_godu/,,False,25.0
+553,Неудержимые,https://www.mann-ivanov-ferber.ru/catalog/product/neuderzhimye/,,False,25.0
+554,"Власть, влияние и политика в организациях",https://www.mann-ivanov-ferber.ru/catalog/product/vlast_vliyanie_i_politika_v_organizaciyah/,,False,25.0
+555,Ctrl Alt Delete,https://www.mann-ivanov-ferber.ru/catalog/product/ctrl_alt_delete/,,False,25.0
+556,Персональный ребрендинг,https://www.mann-ivanov-ferber.ru/catalog/product/personalnyj_rebrending/,,False,25.0
+557,Геймификация в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/geimifikaciya_v_biznese/,,False,25.0
+558,Комплект «Лучшая практика по стратегии»,https://www.mann-ivanov-ferber.ru/catalog/product/luchaya_praktika_po_stratigii/,,False,
+559,Комплект «Самые важные книги о бизнесе»,https://www.mann-ivanov-ferber.ru/catalog/product/samie_vazhnie_knigi_o_biznisi/,,False,
+560,Комплект «Сделай себя сам»,https://www.mann-ivanov-ferber.ru/catalog/product/sdelai_sebya_sam/,,False,
+561,Комплект «Лучшие книги по продажам»,https://www.mann-ivanov-ferber.ru/catalog/product/luchie_knigi_po_prodazham/,,False,
+562,Комплект «Осуществление желаний»,https://www.mann-ivanov-ferber.ru/catalog/product/osushestvlenie_zhelaniy/,,False,
+563,Комплект «Ключевые навыки»,https://www.mann-ivanov-ferber.ru/catalog/product/kluchevie_naviki/,,False,
+564,Правила лучших CEO,https://www.mann-ivanov-ferber.ru/catalog/product/outsiders/,,False,
+565,"Горшочек, не вари!",https://www.mann-ivanov-ferber.ru/catalog/product/bit-literacy/,,False,25.0
+566,Персонализация продаж,https://www.mann-ivanov-ferber.ru/catalog/product/personalizaciya_prodazh/,,False,25.0
+567,Как преодолеть кризисы менеджмента,https://www.mann-ivanov-ferber.ru/catalog/product/mismanagement-crisis/,,False,25.0
+568,Макротренды в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/makrotrendy_v_biznese/,,False,25.0
+569,"Хорошая стратегия, плохая стратегия",https://www.mann-ivanov-ferber.ru/catalog/product/good-strategy-bad-strategy/,,False,
+570,К черту все! Берись и делай!,https://www.mann-ivanov-ferber.ru/catalog/product/k_chertu_vse/,,False,25.0
+571,"Технологии, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/technology/,,False,25.0
+572,Мастера слова,https://www.mann-ivanov-ferber.ru/catalog/product/winning-strategies-for-power-presentations/,,False,25.0
+573,Успешный детский клуб,https://www.mann-ivanov-ferber.ru/catalog/product/detskiy-klub/,,False,25.0
+574,Практический годовой отчет за 2014 год,https://www.mann-ivanov-ferber.ru/catalog/product/prakticheskij-godovoj-otchet-2014/,,False,
+575,Patagonia – бизнес в стиле серфинг,https://www.mann-ivanov-ferber.ru/catalog/product/let-my-people-go-surfing/,,False,25.0
+576,Бухгалтерия без авралов и проблем,https://www.mann-ivanov-ferber.ru/catalog/product/buhgalteriya_bez_avralov_i_problem/,,False,25.0
+577,Нет отбоя от клиентов,https://www.mann-ivanov-ferber.ru/catalog/product/book-yourself-solid-illustrated/,,False,25.0
+578,"Финансисты, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/finansisty_kotorye_izmenili_mir/,,False,25.0
+579,Путь истинного лидера,https://www.mann-ivanov-ferber.ru/catalog/product/put-istinnogo-lidera/,,False,25.0
+580,Поднимая планку,https://www.mann-ivanov-ferber.ru/catalog/product/your-best-just-got-better/,,False,25.0
+581,Спасите заложника,https://www.mann-ivanov-ferber.ru/catalog/product/spasti_zalozhnika/,,False,25.0
+582,Большие данные,https://www.mann-ivanov-ferber.ru/catalog/product/big-data/,,False,
+583,Формула времени,https://www.mann-ivanov-ferber.ru/catalog/product/outlook-2013/,,False,25.0
+584,Бизнес с душой,https://www.mann-ivanov-ferber.ru/catalog/product/the-startup-garden/,,False,
+585,Разверните ваш корабль,https://www.mann-ivanov-ferber.ru/catalog/product/turn-ship-around/,,False,
+586,Продажи большим компаниям,https://www.mann-ivanov-ferber.ru/catalog/product/selling-big-companies/,,False,25.0
+587,Дневник успешного человека,https://www.mann-ivanov-ferber.ru/catalog/product/diary-of-a-successful-person/,,False,25.0
+588,18 минут,https://www.mann-ivanov-ferber.ru/catalog/product/18-minutes/,,False,
+589,Выступление без подготовки,https://www.mann-ivanov-ferber.ru/catalog/product/magic-of-impromptu-speaking/,,False,25.0
+590,Инструменты McKinsey,https://www.mann-ivanov-ferber.ru/catalog/product/instrumenty_mckinsey/,,False,
+591,Уоррен Баффет. Как 5 долларов превратить в 50 миллиардов,https://www.mann-ivanov-ferber.ru/catalog/product/warren-buffett/,,False,
+592,HR-квест,https://www.mann-ivanov-ferber.ru/catalog/product/hr-quest/,,False,25.0
+593,Все о распределении активов,https://www.mann-ivanov-ferber.ru/catalog/product/vse-o-rspr-aktivov/,,False,
+594,Кодекс выживания,https://www.mann-ivanov-ferber.ru/catalog/product/code/,,False,25.0
+595,Скоринговые карты для оценки кредитных рисков,https://www.mann-ivanov-ferber.ru/catalog/product/credit-risk-scorecards/,,False,
+596,Карьера для интровертов,https://www.mann-ivanov-ferber.ru/catalog/product/self-promotion-introverts/,,False,25.0
+597,Будущее глазами одного из самых влиятельных инвесторов в мире,https://www.mann-ivanov-ferber.ru/catalog/product/street-smarts/,,False,
+598,Игра на победу,https://www.mann-ivanov-ferber.ru/catalog/product/paying-to-win/,,False,25.0
+599,Нешаблонное мышление,https://www.mann-ivanov-ferber.ru/catalog/product/business-beyond-box/,,False,25.0
+600,Все о стратегиях инвестирования на фондовом рынке,https://www.mann-ivanov-ferber.ru/catalog/product/vse-o-strategiyah/,,False,
+601,Месяц в небе,https://www.mann-ivanov-ferber.ru/catalog/product/month-sky/,,False,25.0
+602,Уроки выдающихся лидеров,https://www.mann-ivanov-ferber.ru/catalog/product/true_north/,,False,
+603,Оценка персонала методом ассессмент-центра,https://www.mann-ivanov-ferber.ru/catalog/product/ocenka-personala/,,False,
+604,Умение слушать,https://www.mann-ivanov-ferber.ru/catalog/product/oower-listening/,,False,25.0
+605,Настройка бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/nastrojka_biznesa/,,False,
+606,Контентная стратегия для мобильных устройств,https://www.mann-ivanov-ferber.ru/catalog/product/content-strategy-for-mobile/,,False,
+607,"Помогите им вырасти или смотрите, как они уходят",https://www.mann-ivanov-ferber.ru/catalog/product/help-them-grow/,,False,25.0
+608,Вау!-проекты. Преврати себя в бренд (комплект из 2 книг),https://www.mann-ivanov-ferber.ru/catalog/product/set7/,,False,
+609,Ключевые книги о бизнесе (CD),https://www.mann-ivanov-ferber.ru/catalog/product/audio/set6/,,False,25.0
+610,Сердце компании,https://www.mann-ivanov-ferber.ru/catalog/product/advantage/,,False,25.0
+611,Мастер звонка,https://www.mann-ivanov-ferber.ru/catalog/product/call/,,False,25.0
+612,Правила эффективного лидерства,https://www.mann-ivanov-ferber.ru/catalog/product/predictable-results/,,False,
+613,Безумно просто,https://www.mann-ivanov-ferber.ru/catalog/product/bezumno-prosto/,,False,
+614,Маркетинг в социальных сетях,https://www.mann-ivanov-ferber.ru/catalog/product/social-media-marketing/,,False,25.0
+615,Искусство заключать сделки,https://www.mann-ivanov-ferber.ru/catalog/product/trump/,,False,
+616,Построенные навечно (mp3),https://www.mann-ivanov-ferber.ru/catalog/product/built-to-last-mp3/,,False,
+617,Ключевые идеи. Майкл Портер,https://www.mann-ivanov-ferber.ru/catalog/product/understanding-michael-porter/,,False,
+618,Обнимите своих сотрудников,https://www.mann-ivanov-ferber.ru/catalog/product/hug-your-people/,,False,25.0
+619,Идеальный питч,https://www.mann-ivanov-ferber.ru/catalog/product/pitch/,,False,
+620,Выступление в стиле TED,https://www.mann-ivanov-ferber.ru/catalog/product/ted/,,False,
+621,Система Кудрина,https://www.mann-ivanov-ferber.ru/catalog/product/kudrin/,,False,25.0
+622,Вау!-проекты,https://www.mann-ivanov-ferber.ru/catalog/product/fifty-ways/,,False,25.0
+623,Slide:ology,https://www.mann-ivanov-ferber.ru/catalog/product/slideology/,,False,
+624,Всё об индикаторах рынка,https://www.mann-ivanov-ferber.ru/catalog/product/vse-ob-indikat-rinka/,,False,
+625,"Моя жизнь, мои достижения",https://www.mann-ivanov-ferber.ru/catalog/product/my-life-and-work/,,False,
+626,От хорошего к великому. Как гибнут великие. Великие по собственному выбору (комплект из 3 книг),https://www.mann-ivanov-ferber.ru/catalog/product/set3/,,False,
+627,Правила лидеров. Топ-50,https://www.mann-ivanov-ferber.ru/catalog/product/pravila_liderov/,,False,
+628,Мастерство презентации,https://www.mann-ivanov-ferber.ru/catalog/product/presentationsecrets/,,False,25.0
+629,Все об акциях,https://www.mann-ivanov-ferber.ru/catalog/product/vse-ob-akciyah/,,False,
+630,Руководство разумного инвестора,https://www.mann-ivanov-ferber.ru/catalog/product/the-little-book-of-common-sense-investing/,,False,
+631,Психология убеждения,https://www.mann-ivanov-ferber.ru/catalog/product/yes/,,False,25.0
+632,Охота на покупателя,https://www.mann-ivanov-ferber.ru/catalog/product/ohotanapokypatel/,,False,25.0
+633,Ваш МасBook Air может больше,https://www.mann-ivanov-ferber.ru/catalog/product/macbook/,,False,
+634,Все об инвестировании,https://www.mann-ivanov-ferber.ru/catalog/product/all-about-investing/,,False,
+635,Маркетинговая машина,https://www.mann-ivanov-ferber.ru/catalog/product/marketing100cont/,,False,
+636,Отдел продаж под ключ,https://www.mann-ivanov-ferber.ru/catalog/product/sales-department-under-key/,,False,25.0
+637,Выйди из зоны комфорта. Измени свою жизнь,https://www.mann-ivanov-ferber.ru/catalog/product/eat_that_frog/,,False,25.0
+638,Великие по собственному выбору,https://www.mann-ivanov-ferber.ru/catalog/product/great-choice/,,False,25.0
+639,Сила простоты,https://www.mann-ivanov-ferber.ru/catalog/product/sila-prostoty/,,False,
+640,Правила Джобса (mp3),https://www.mann-ivanov-ferber.ru/catalog/product/theinnovationsecretsofstevejobs-mp3/,,False,
+641,Управляя рисками,https://www.mann-ivanov-ferber.ru/catalog/product/riskcontrollers/,,False,25.0
+642,Столкновение культур,https://www.mann-ivanov-ferber.ru/catalog/product/whenculturescollide/,,False,
+643,Искусство быть хорошим руководителем,https://www.mann-ivanov-ferber.ru/catalog/product/goodboss/,,False,
+644,"Бизнес-идеи, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/business-ideas/,,False,25.0
+645,Отношение определяет результат,https://www.mann-ivanov-ferber.ru/catalog/product/how/,,False,25.0
+646,На пике возможностей,https://www.mann-ivanov-ferber.ru/catalog/product/peak/,,False,25.0
+647,Уроки дизайна от Apple,https://www.mann-ivanov-ferber.ru/catalog/product/design-apple/,,False,
+648,Из третьего мира — в первый,https://www.mann-ivanov-ferber.ru/catalog/product/fromthird/,,False,25.0
+649,Deadline. Управление проектами (комплект из 2 книг),https://www.mann-ivanov-ferber.ru/catalog/product/komplekt-upravleniedeadline/,,False,
+650,От хорошего к великому. Как гибнут великие (комплект из 2 книг),https://www.mann-ivanov-ferber.ru/catalog/product/komplekt/,,False,
+651,Управление спросом,https://www.mann-ivanov-ferber.ru/catalog/product/demand/,,False,
+652,"Слова, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/slova-kotorye-izmenily-mir/,,False,
+653,Дизайн – это работа,https://www.mann-ivanov-ferber.ru/catalog/product/design-job/,,False,
+654,Офис в стиле фанк,https://www.mann-ivanov-ferber.ru/catalog/product/office-funky/,,False,
+655,Процессный подход к управлению,https://www.mann-ivanov-ferber.ru/catalog/product/the-process-approach-to-management/,,False,
+656,Ритейл от первого лица,https://www.mann-ivanov-ferber.ru/catalog/product/retail/,,False,25.0
+657,Бизнес в стиле Virgin,https://www.mann-ivanov-ferber.ru/catalog/product/virgin/,,False,25.0
+658,Правила выдающейся карьеры,https://www.mann-ivanov-ferber.ru/catalog/product/great/,,False,25.0
+659,Стартап за $100,https://www.mann-ivanov-ferber.ru/catalog/product/100-startup/,,False,
+660,Еженедельник успешных продаж,https://www.mann-ivanov-ferber.ru/catalog/product/weekly-sales-success/,,False,25.0
+661,Эффективный руководитель (в кожаном переплете),https://www.mann-ivanov-ferber.ru/catalog/product/effective-executive/,,False,
+662,Стимулирование продаж,https://www.mann-ivanov-ferber.ru/catalog/product/sales-promotion/,,False,
+663,Слон на танцполе,https://www.mann-ivanov-ferber.ru/catalog/product/slon-na-tanzpole/,,False,
+664,CSS3 для веб-дизайнеров,https://www.mann-ivanov-ferber.ru/catalog/product/web-designers/,,False,
+665,HTML5 для веб-дизайнеров,https://www.mann-ivanov-ferber.ru/catalog/product/html5-web-designers/,,False,
+666,Метод тыквы,https://www.mann-ivanov-ferber.ru/catalog/product/pumpkin-plan/,,False,
+667,Как зарабатывать деньги в интернете,https://www.mann-ivanov-ferber.ru/catalog/product/true-moneymaker/,,False,25.0
+668,Поведенческая экономика,https://www.mann-ivanov-ferber.ru/catalog/product/predictably-irrational/,,False,
+669,Джек Уэлч,https://www.mann-ivanov-ferber.ru/catalog/product/jack-straight-from-the-gut/,,False,
+670,Код Дурова,https://www.mann-ivanov-ferber.ru/catalog/product/kod-durova/,,False,25.0
+671,5 граней лидерства,https://www.mann-ivanov-ferber.ru/catalog/product/5dleadership/,,False,
+672,Практический годовой отчет за 2013 год,https://www.mann-ivanov-ferber.ru/catalog/product/prakticheskij_godovoj_otchet/,,False,
+673,Все об инвестировании в золото,https://www.mann-ivanov-ferber.ru/catalog/product/allaboutinvestingingold/,,False,
+674,Манифест лидера,https://www.mann-ivanov-ferber.ru/catalog/product/what-matters-now/,,False,
+675,Совет на миллион,https://www.mann-ivanov-ferber.ru/catalog/product/millionaire-messenger/,,False,
+676,Правила Zappos,https://www.mann-ivanov-ferber.ru/catalog/product/zappos-experience/,,False,
+677,Блестящие совещания,https://www.mann-ivanov-ferber.ru/catalog/product/great-meetings/,,False,
+678,Как гибнут великие,https://www.mann-ivanov-ferber.ru/catalog/product/how-the-mighty-fall_1/,,False,25.0
+679,Бизнес-процессы,https://www.mann-ivanov-ferber.ru/catalog/product/business-processes/,,False,
+680,"Лидеры, которые изменили мир (в кожаном переплете)",https://www.mann-ivanov-ferber.ru/catalog/product/leaders1/,,False,
+681,"Речи, которые изменили Россию (в кожаном переплете)",https://www.mann-ivanov-ferber.ru/catalog/product/speeches-ru/,,False,
+682,"Компании, которые изменили мир (в кожаном переплете)",https://www.mann-ivanov-ferber.ru/catalog/product/companies1/,,False,
+683,"Речи, которые изменили мир (в кожаном переплете)",https://www.mann-ivanov-ferber.ru/catalog/product/speeches-kozha/,,False,
+684,"Работай меньше, успевай больше",https://www.mann-ivanov-ferber.ru/catalog/product/personal-efficiency-program/,,False,25.0
+685,Кадровый учет и управление персоналом,https://www.mann-ivanov-ferber.ru/catalog/product/secrety-ku/,,False,
+686,Организация кадрового учета и расчета зарплаты,https://www.mann-ivanov-ferber.ru/catalog/product/secrety-zp/,,False,
+687,Банк и касса. Издание 3,https://www.mann-ivanov-ferber.ru/catalog/product/bank-i-kassa/,,False,
+688,Кадровый учет и зарплата. Издание 3,https://www.mann-ivanov-ferber.ru/catalog/product/kadroviy-uchet/,,False,
+689,Учет основных средств. Издание 3,https://www.mann-ivanov-ferber.ru/catalog/product/uchet-sredstv/,,False,
+690,Учет производственных операций. Издание 3,https://www.mann-ivanov-ferber.ru/catalog/product/uchet-operaciy/,,False,
+691,Учет расчетов по НДС. Издание 3,https://www.mann-ivanov-ferber.ru/catalog/product/uchet-raschetov-nds/,,False,
+692,Время действовать,https://www.mann-ivanov-ferber.ru/catalog/product/we-first/,,False,
+693,Практика управления Mayo Clinic,https://www.mann-ivanov-ferber.ru/catalog/product/mayo-clinic/,,False,25.0
+694,Тренируем адаптивность,https://www.mann-ivanov-ferber.ru/catalog/product/responding-effectively-change/,,False,
+695,Усиливаем стрессоустойчивость,https://www.mann-ivanov-ferber.ru/catalog/product/managing-leadership-stress/,,False,
+696,Формируем стойкость,https://www.mann-ivanov-ferber.ru/catalog/product/how-thrive-times-change/,,False,
+697,Развиваем способность к изменениям,https://www.mann-ivanov-ferber.ru/catalog/product/helping-people-manage-transition/,,False,
+698,Развиваем восприимчивость к обучению,https://www.mann-ivanov-ferber.ru/catalog/product/becoming-more-versatile-learner/,,False,
+699,Длинный хвост,https://www.mann-ivanov-ferber.ru/catalog/product/longtail/,,False,
+700,Заработная плата в 2013 году,https://www.mann-ivanov-ferber.ru/catalog/product/zarabotnayaplata/,,False,
+701,Хозяйственные операции в «1С:Бухгалтерии 8» (редакция 2.0),https://www.mann-ivanov-ferber.ru/catalog/product/hosyaystvennie-operacii/,,False,
+702,Расчеты по оплате труда,https://www.mann-ivanov-ferber.ru/catalog/product/sekreti/,,False,
+703,1С:Предприятие 8.2. Практическое пособие разработчика,https://www.mann-ivanov-ferber.ru/catalog/product/posobie/,,False,
+704,1С:Предприятие 8.2. Версия для обучения программированию» (+CD),https://www.mann-ivanov-ferber.ru/catalog/product/versiya-dlya-obucheniya-programmirovaniyu/,,False,
+705,Бухгалтерский и налоговый учет в «1С:Бухгалтерии 8»,https://www.mann-ivanov-ferber.ru/catalog/product/nalogoviy-uchet/,,False,
+706,1С:Бухгалтерия 8 как на ладони,https://www.mann-ivanov-ferber.ru/catalog/product/izdanie-5/,,False,
+707,1С:Бухгалтерия 8. Учебная версия (+CD),https://www.mann-ivanov-ferber.ru/catalog/product/1c-buhgalteriya-8/,,False,
+708,Сам себе MBA,https://www.mann-ivanov-ferber.ru/catalog/product/personal-mba/,1046.0,True,25.0
+709,Веди людей за собой,https://www.mann-ivanov-ferber.ru/catalog/product/vedi-ludej-za-soboj/,,False,25.0
+710,Dream Team,https://www.mann-ivanov-ferber.ru/catalog/product/dreamteam/,,False,25.0
+711,Построенные навечно (в кожаном переплете),https://www.mann-ivanov-ferber.ru/catalog/product/built-to-last-kozha/,,False,
+712,От хорошего к великому (в кожаном переплете),https://www.mann-ivanov-ferber.ru/catalog/product/good-to-great-kozha/,,False,
+713,Эффективный руководитель,https://www.mann-ivanov-ferber.ru/catalog/product/theeffectiveexecutive/,,False,25.0
+714,Бизнес. Перезагрузка,https://www.mann-ivanov-ferber.ru/catalog/product/business-reboot/,,False,25.0
+715,Slide:Ology. Resonate,https://www.mann-ivanov-ferber.ru/catalog/product/komplects3/,,False,
+716,Миллионеры из App Store,https://www.mann-ivanov-ferber.ru/catalog/product/appillionaires/,,False,
+717,Сколково: принуждение к чуду,https://www.mann-ivanov-ferber.ru/catalog/product/skolkovo-1/,,False,25.0
+718,Управляя менеджерами,https://www.mann-ivanov-ferber.ru/catalog/product/managing-managers/,,False,
+719,Мой первый бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/start-your-business-in-7-days/,,False,
+720,Удачные переговоры,https://www.mann-ivanov-ferber.ru/catalog/product/bargainingforadvantage/,,False,
+721,Переговоры без поражения,https://www.mann-ivanov-ferber.ru/catalog/product/gettingtoyes/,,False,25.0
+722,Мелкие ставки,https://www.mann-ivanov-ferber.ru/catalog/product/littlebets/,,False,25.0
+723,Стартап,https://www.mann-ivanov-ferber.ru/catalog/product/art-start/,,False,
+724,Преврати себя в бренд!,https://www.mann-ivanov-ferber.ru/catalog/product/turnyourselfintoabrand/,,False,
+725,Сначала мобильные!,https://www.mann-ivanov-ferber.ru/catalog/product/mobilfirst/,,False,
+726,Баффет — инвесторам,https://www.mann-ivanov-ferber.ru/catalog/product/buffetbites/,,False,
+727,ИКЕА: собери свою мечту,https://www.mann-ivanov-ferber.ru/catalog/product/ikeaadutytogrow/,,False,
+728,Дизайн-мышление в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/changebydesign/,,False,25.0
+729,Как подготовиться к переговорам за час,https://www.mann-ivanov-ferber.ru/catalog/product/hour/,,False,
+730,Менеджмент. Вызовы XXI века,https://www.mann-ivanov-ferber.ru/catalog/product/challenges/,,False,
+731,Эффект импульса. Стратегия голубого океана,https://www.mann-ivanov-ferber.ru/catalog/product/komplects4/,,False,
+732,Неизвестный Стив,https://www.mann-ivanov-ferber.ru/catalog/product/i/,,False,
+733,Успешные переговоры,https://www.mann-ivanov-ferber.ru/catalog/product/successful-negotiations/,,False,
+734,Основы контентной стратегии,https://www.mann-ivanov-ferber.ru/catalog/product/elements-content-strategy/,,False,
+735,Друкер на каждый день. 366 советов успешному менеджеру,https://www.mann-ivanov-ferber.ru/catalog/product/drucker/,,False,
+736,Наш Айсберг тает,https://www.mann-ivanov-ferber.ru/catalog/product/nash-aysberg-taet/,,False,
+737,Приводим жизнь в порядок,https://www.mann-ivanov-ferber.ru/catalog/product/privodim-zhizn-v-poryadok/,,False,
+738,Продай свою идею!,https://www.mann-ivanov-ferber.ru/catalog/product/proday-svoyu-ideyu/,,False,
+739,Трудно быть боссом,https://www.mann-ivanov-ferber.ru/catalog/product/trudno-byt-bossom/,,False,
+740,Удача в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/udacha-v-biznese/,,False,
+741,Эмоциональный веб-дизайн. Отзывчивый веб-дизайн,https://www.mann-ivanov-ferber.ru/catalog/product/komplect/,,False,
+742,Первые 90 дней,https://www.mann-ivanov-ferber.ru/catalog/product/firstdays/,,False,25.0
+743,Оставь свой след,https://www.mann-ivanov-ferber.ru/catalog/product/startsomethingthatmatters/,,False,25.0
+744,Resonate,https://www.mann-ivanov-ferber.ru/catalog/product/resonate/,,False,
+745,Школа продаж,https://www.mann-ivanov-ferber.ru/catalog/product/school-sales/,,False,
+746,Компания мечты,https://www.mann-ivanov-ferber.ru/catalog/product/we/,,False,
+747,Больше денег от вашего бизнеса,https://www.mann-ivanov-ferber.ru/catalog/product/moremoney/,,False,25.0
+748,Новая цель,https://www.mann-ivanov-ferber.ru/catalog/product/velcty/,,False,25.0
+749,iКона. Стив Джобс,https://www.mann-ivanov-ferber.ru/catalog/product/icon/,,False,
+750,Разумное распределение активов,https://www.mann-ivanov-ferber.ru/catalog/product/theintelligentassetallocator/,,False,
+751,Уходим в отрыв,https://www.mann-ivanov-ferber.ru/catalog/product/double-double/,,False,25.0
+752,Мартышкин труд. Уолл-стрит изнутри,https://www.mann-ivanov-ferber.ru/catalog/product/monkeybusiness/,,False,
+753,Startup Weekend,https://www.mann-ivanov-ferber.ru/catalog/product/fromconcepttocreation/,,False,
+754,Детский клуб: как открыть и сделать прибыльным,https://www.mann-ivanov-ferber.ru/catalog/product/detskiy-club/,,False,
+755,Управление проектами. Корпоративная система — шаг за шагом,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-project/,,False,25.0
+756,Секреты великих ораторов,https://www.mann-ivanov-ferber.ru/catalog/product/sekrety-velikikh-oratorov/,,False,25.0
+757,Магия Pixar,https://www.mann-ivanov-ferber.ru/catalog/product/thepixartouch/,,False,
+758,Издержки вниз – продажи вверх,https://www.mann-ivanov-ferber.ru/catalog/product/048/,,False,25.0
+759,Сантехники и провидцы,https://www.mann-ivanov-ferber.ru/catalog/product/plumbers/,,False,
+760,Уоррен Баффет,https://www.mann-ivanov-ferber.ru/catalog/product/warlife2/,,False,
+761,Вторая космическая,https://www.mann-ivanov-ferber.ru/catalog/product/escapevelocity/,,False,
+762,Финансовые услуги: перезагрузка,https://www.mann-ivanov-ferber.ru/catalog/product/reinventing/,,False,
+763,Рунетология,https://www.mann-ivanov-ferber.ru/catalog/product/runetology/,,False,
+764,Поиск бизнес-модели,https://www.mann-ivanov-ferber.ru/catalog/product/tthlb/,,False,
+765,Внутри Coca-cola,https://www.mann-ivanov-ferber.ru/catalog/product/insidecocacola/,,False,
+766,Всегда на связи,https://www.mann-ivanov-ferber.ru/catalog/product/alwayson/,,False,
+767,Управление стартапом,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-startapom/,,False,
+768,Стартап вокруг клиента,https://www.mann-ivanov-ferber.ru/catalog/product/tocustomerdevelopment/,,False,
+769,Ключевые переговоры,https://www.mann-ivanov-ferber.ru/catalog/product/conversationstools/,,False,25.0
+770,Правила Голдратта,https://www.mann-ivanov-ferber.ru/catalog/product/pravgold/,,False,
+771,Формула №1.,https://www.mann-ivanov-ferber.ru/catalog/product/formula1/,,False,
+772,"Ангелы, драконы и стервятники",https://www.mann-ivanov-ferber.ru/catalog/product/invetirctapov/,,False,
+773,iPad и iPhone: 50 лучших приложений,https://www.mann-ivanov-ferber.ru/catalog/product/ipadxodork-1/,,False,25.0
+774,Электрические методы обогащения,https://www.mann-ivanov-ferber.ru/catalog/product/elekmetobog/,,False,
+775,Менеджер и организация,https://www.mann-ivanov-ferber.ru/catalog/product/menedjeriorganizacia/,,False,
+776,WOW-результат: бери и делай!,https://www.mann-ivanov-ferber.ru/catalog/product/wow/,,False,
+777,Эмоциональный веб-дизайн,https://www.mann-ivanov-ferber.ru/catalog/product/emotional-web-design/,,False,
+778,Как стать бизнесменом,https://www.mann-ivanov-ferber.ru/catalog/product/kak-stat-biznesmenom/,,False,
+779,Отзывчивый веб-дизайн,https://www.mann-ivanov-ferber.ru/catalog/product/otzivchivij-web-design/,,False,
+780,Гарвардская школа переговоров,https://www.mann-ivanov-ferber.ru/catalog/product/positiveno/,,False,25.0
+781,Как преодолеть НЕТ,https://www.mann-ivanov-ferber.ru/catalog/product/gettingpastno/,,False,
+782,Фанки идеи,https://www.mann-ivanov-ferber.ru/catalog/product/franki/,,False,
+783,Стартап без бюджета,https://www.mann-ivanov-ferber.ru/catalog/product/tbb2/,,False,
+784,Маркетинг без бюджета,https://www.mann-ivanov-ferber.ru/catalog/product/marketbezbud/,,False,25.0
+785,Арифметика продаж. Руководство по управлению продавцами.,https://www.mann-ivanov-ferber.ru/catalog/product/aclanovnabor/,,False,25.0
+786,Цель-2. Дело не в везении,https://www.mann-ivanov-ferber.ru/catalog/product/celdel/,,False,
+787,"Переговоры, которые работают",https://www.mann-ivanov-ferber.ru/catalog/product/gettingmore/,,False,
+788,Правила прибыльных стартапов,https://www.mann-ivanov-ferber.ru/catalog/product/rockefeller-habits/,,False,
+789,Вверх!,https://www.mann-ivanov-ferber.ru/catalog/product/vverh/,,False,
+790,Фрикономика,https://www.mann-ivanov-ferber.ru/catalog/product/freaconomics/,,False,
+791,Какого цвета ваш парашют?,https://www.mann-ivanov-ferber.ru/catalog/product/colourofparachute/,,False,
+792,Доставляя счастье,https://www.mann-ivanov-ferber.ru/catalog/product/deliveringhappiness/,,False,25.0
+793,Бизнес-фитнес,https://www.mann-ivanov-ferber.ru/catalog/product/howfitisyourbusiness/,,False,
+794,Я так и знал!,https://www.mann-ivanov-ferber.ru/catalog/product/isnitobvious/,,False,
+795,Незаменимый,https://www.mann-ivanov-ferber.ru/catalog/product/linchpin/,,False,
+796,Управление продажами,https://www.mann-ivanov-ferber.ru/catalog/product/salesmanagement/,,False,
+797,Я слышу вас насквозь,https://www.mann-ivanov-ferber.ru/catalog/product/justlisten/,,False,25.0
+798,Позитивная иррациональность,https://www.mann-ivanov-ferber.ru/catalog/product/perfectlyirrational/,,False,
+799,Вышел хеджер из тумана,https://www.mann-ivanov-ferber.ru/catalog/product/hedgehogging/,,False,25.0
+800,Фиолетовая корова,https://www.mann-ivanov-ferber.ru/catalog/product/purplecow/,,False,25.0
+801,Переговоры о зарплате,https://www.mann-ivanov-ferber.ru/catalog/product/101salarysecrets/,,False,
+802,Как поддерживать дела в порядке,https://www.mann-ivanov-ferber.ru/catalog/product/makingitallwork/,,False,
+803,Материальная мотивация продавцов,https://www.mann-ivanov-ferber.ru/catalog/product/sellersmotivation/,,False,
+804,Десять секретов продаж,https://www.mann-ivanov-ferber.ru/catalog/product/10lawsofselling/,,False,
+805,Жизнь и работа за рубежом,https://www.mann-ivanov-ferber.ru/catalog/product/sander/,,False,
+806,Прогноз продаж,https://www.mann-ivanov-ferber.ru/catalog/product/salesforecast/,,False,
+807,Выбор сильнейших,https://www.mann-ivanov-ferber.ru/catalog/product/greatpeopledecisions/,,False,
+808,iПрезентация,https://www.mann-ivanov-ferber.ru/catalog/product/presentationsecretsofstevejobs2/,,False,
+809,Первая волна мирового финансового кризиса: промежуточные итоги,https://www.mann-ivanov-ferber.ru/catalog/product/reflectionsofthecrashof2008/,,False,
+810,Предсказуемая иррациональность,https://www.mann-ivanov-ferber.ru/catalog/product/predictablyirrationals/,,False,
+811,Deadline,https://www.mann-ivanov-ferber.ru/catalog/product/deadline1/,,False,25.0
+812,Искусство делового письма,https://www.mann-ivanov-ferber.ru/catalog/product/idp/,,False,25.0
+813,"Речи, которые изменили Россию",https://www.mann-ivanov-ferber.ru/catalog/product/speechesru/,,False,25.0
+814,Mary Kay: Путь к успеху,https://www.mann-ivanov-ferber.ru/catalog/product/themarykayway/,,False,
+815,СПИН-продажи. Практическое руководство,https://www.mann-ivanov-ferber.ru/catalog/product/spinfieldbook/,,False,
+816,Тайм-драйв,https://www.mann-ivanov-ferber.ru/catalog/product/tajm-drajv/,,False,25.0
+817,"У всех спад, у вас – подъем",https://www.mann-ivanov-ferber.ru/catalog/product/theupsideofthedownturn/,,False,
+818,Команды менеджеров,https://www.mann-ivanov-ferber.ru/catalog/product/managementteams/,,False,25.0
+819,Камасутра для оратора,https://www.mann-ivanov-ferber.ru/catalog/product/050/,,False,25.0
+820,Как я стал боссом,https://www.mann-ivanov-ferber.ru/catalog/product/046/,,False,
+821,Эффект импульса,https://www.mann-ivanov-ferber.ru/catalog/product/momentum/,,False,
+822,"Компании, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/companies/,,False,25.0
+823,Рост бизнеса под увеличительным стеклом,https://www.mann-ivanov-ferber.ru/catalog/product/045/,,False,
+824,К выступлению готов!,https://www.mann-ivanov-ferber.ru/catalog/product/044/,,False,25.0
+825,К черту цены! Создавайте ценность,https://www.mann-ivanov-ferber.ru/catalog/product/042/,,False,
+826,Бизнес по науке,https://www.mann-ivanov-ferber.ru/catalog/product/scn/,,False,
+827,"Речи, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/speeches/,,False,25.0
+828,"Лидеры, которые изменили мир",https://www.mann-ivanov-ferber.ru/catalog/product/leaders/,,False,25.0
+829,Смерть священным коровам!,https://www.mann-ivanov-ferber.ru/catalog/product/041/,,False,
+830,Лидерство через конфликт,https://www.mann-ivanov-ferber.ru/catalog/product/leading-conflict/,,False,
+831,Ничего лишнего. Философия ведения бизнеса от СЕО Gillette,https://www.mann-ivanov-ferber.ru/catalog/product/040/,,False,
+832,Секреты величия,https://www.mann-ivanov-ferber.ru/catalog/product/038/,,False,
+833,Почему люди должны следовать за вами?,https://www.mann-ivanov-ferber.ru/catalog/product/why/,,False,
+834,Жизнь внутри пузыря,https://www.mann-ivanov-ferber.ru/catalog/product/035/,,False,
+835,СПИН-продажи,https://www.mann-ivanov-ferber.ru/catalog/product/034/,,False,25.0
+836,Стратегия и толстый курильщик,https://www.mann-ivanov-ferber.ru/catalog/product/033/,,False,25.0
+837,Бизнес в стиле фанк навсегда,https://www.mann-ivanov-ferber.ru/catalog/product/fb-forever/,,False,
+838,Путь Черепах,https://www.mann-ivanov-ferber.ru/catalog/product/028/,,False,
+839,Бизнес в стиле фанк,https://www.mann-ivanov-ferber.ru/catalog/product/funky-business/,,False,
+840,Основы. Тренды,https://www.mann-ivanov-ferber.ru/catalog/product/tp-trends/,,False,
+841,Основы. Дизайн,https://www.mann-ivanov-ferber.ru/catalog/product/tp-design/,,False,
+842,Сверху вниз,https://www.mann-ivanov-ferber.ru/catalog/product/top-down/,,False,
+843,Влейте в нее свое сердце,https://www.mann-ivanov-ferber.ru/catalog/product/starbucks/,,False,
+844,Корпоративная религия,https://www.mann-ivanov-ferber.ru/catalog/product/corporate-religion/,,False,
+845,Команда победителей,https://www.mann-ivanov-ferber.ru/catalog/product/leadership/,,False,
+846,Караоке-капитализм,https://www.mann-ivanov-ferber.ru/catalog/product/karaoke/,,False,
+847,Все верные решения,https://www.mann-ivanov-ferber.ru/catalog/product/right-moves/,,False,
+848,Демократическое предприятие,https://www.mann-ivanov-ferber.ru/catalog/product/democratic/,,False,
+849,Менеджмент от А до Я,https://www.mann-ivanov-ferber.ru/catalog/product/a-z-management/,,False,
+850,Построенные навечно,https://www.mann-ivanov-ferber.ru/catalog/product/built-last/,,False,25.0
+851,Netократия,https://www.mann-ivanov-ferber.ru/catalog/product/netocracy/,,False,
+852,Рефрейминг организаций,https://www.mann-ivanov-ferber.ru/catalog/product/reframing/,,False,
+853,Говори на языке диаграмм,https://www.mann-ivanov-ferber.ru/catalog/product/026/,,False,25.0
+854,Ответы на 74 ключевых вопроса о современном бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/022/,,False,
+855,Пятничный менеджер,https://www.mann-ivanov-ferber.ru/catalog/product/021/,,False,
+856,Разумная промышленная политика,https://www.mann-ivanov-ferber.ru/catalog/product/rpp/,,False,
+857,Письма о главном,https://www.mann-ivanov-ferber.ru/catalog/product/020/,,False,
+858,Почему гордость важнее денег,https://www.mann-ivanov-ferber.ru/catalog/product/019/,,False,
+859,Путь собственника,https://www.mann-ivanov-ferber.ru/catalog/product/018/,,False,
+860,Формула времени,https://www.mann-ivanov-ferber.ru/catalog/product/016/,,False,
+861,Великолепные мероприятия,https://www.mann-ivanov-ferber.ru/catalog/product/012/,,False,
+862,Реинжиниринг корпорации,https://www.mann-ivanov-ferber.ru/catalog/product/008/,,False,
+863,Война за таланты,https://www.mann-ivanov-ferber.ru/catalog/product/003/,,False,25.0
+864,Маркетинг на 100%: ремикс,https://www.mann-ivanov-ferber.ru/catalog/product/002/,,False,25.0
+865,2018,,,False,
+866,fakebook,,,False,
+867,Налоги за 14 дней,https://www.mann-ivanov-ferber.ru/catalog/product/nalogi-za-14-dney/,,False,25.0
+868,Тест,https://www.mann-ivanov-ferber.ru/catalog/product/%D1%82%D0%B5%D1%81%D1%82/,,False,
+869,Размещение акций: структурирование и ценообразование,https://www.mann-ivanov-ferber.ru/catalog/product/razmeschenie-akcij/,,False,25.0
+870,Харизма лидера. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/xarizma-lidera-neon-pocketbooks/,,False,25.0
+871,Сложные подчиненные: новые вызовы. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/sloznye-podcinennye-novye-vyzovy-neon-pocketbooks/,,False,
+872,Управление изменениями,https://www.mann-ivanov-ferber.ru/catalog/product/upravlenie-izmeneniiami/,,False,
+873,Конструктор речевого имиджа,https://www.mann-ivanov-ferber.ru/catalog/product/konstruktor-recevogo-imidza/,,False,
+874,Национальные особенности управления в России,https://www.mann-ivanov-ferber.ru/catalog/product/nacionalnye-osobennosti-upravleniia-v-rossii/,,False,
+875,"Бренд-медиа, которое окупается",https://www.mann-ivanov-ferber.ru/catalog/product/brend-media-kotoroe-okupaetsia/,,False,
+876,Суперкоманды,https://www.mann-ivanov-ferber.ru/catalog/product/superkomandy/,,False,
+877,Книга МТС,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-mts/,,False,
+878,Книга о Сэме Альтмане,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-o-seme-altmane/,,False,
+879,Темп — это стратегия,https://www.mann-ivanov-ferber.ru/catalog/product/temp-eto-strategiia/,,False,
+880,Современные системы управления,https://www.mann-ivanov-ferber.ru/catalog/product/sovremennye-sistemy-upravleniia/,,False,
+881,Результат руками команды,https://www.mann-ivanov-ferber.ru/catalog/product/rezultat-rukami-komandy/,,False,
+882,Оптимальный максимум: стратегия личной и профессиональной продуктивности,https://www.mann-ivanov-ferber.ru/catalog/product/optimalnyi-maksimum-strategiia-licnoi-i-professionalnoi-produktivnosti/,,False,
+883,Exceptional Experiences: Five Luxury Levers to Elevate Every Aspect of Your Business,https://www.mann-ivanov-ferber.ru/catalog/product/exceptional-experiences-five-luxury-levers-to-elevate-every-aspect-of-your-business/,,False,
+884,Как заключить корпоративный договор,https://www.mann-ivanov-ferber.ru/catalog/product/kak-zakliucit-korporativnyi-dogovor/,,False,
+885,Венчурное мышление. 9 принципов роста бизнеса в любых условиях. NEON Pocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/vencurnoe-myslenie-9-principov-rosta-biznesa-v-liubyx-usloviiax-neon-pocketbooks/,,False,
+886,Кросс — культурный интеллект,https://www.mann-ivanov-ferber.ru/catalog/product/kross-kulturnyi-intellekt/,,False,
+887,Эффективная навигация по подводным корпоративным течениям,https://www.mann-ivanov-ferber.ru/catalog/product/effektivnaia-navigaciia-po-podvodnym-korporativnym-teceniiam/,,False,
+888,Future Readiness. How to Thrive in the Future of Work,https://www.mann-ivanov-ferber.ru/catalog/product/future-readiness-how-to-thrive-in-the-future-of-work/,,False,
+889,Здравоохранение с человеческим лицом,https://www.mann-ivanov-ferber.ru/catalog/product/zdravooxranenie-s-celoveceskim-licom/,,False,
+890,Jetzt sind Sie gefragt,https://www.mann-ivanov-ferber.ru/catalog/product/jetzt-sind-sie-gefragt/,,False,
+891,Корпораты,https://www.mann-ivanov-ferber.ru/catalog/product/korporaty/,,False,
+892,Секреты инновационного лидерства крупнейших бигтех-компаний,https://www.mann-ivanov-ferber.ru/catalog/product/sekrety-innovacionnogo-liderstva-krupneisix-bigtex-kompanii/,,False,
+893,"The Warren Buffett Way, Third Edition",https://www.mann-ivanov-ferber.ru/catalog/product/the-warren-buffett-way-third-edition/,,False,
+894,World Chess,https://www.mann-ivanov-ferber.ru/catalog/product/world-chess/,,False,
+895,Ментальное здоровье предпринимателя,https://www.mann-ivanov-ferber.ru/catalog/product/mentalnoe-zdorove-predprinimatelia/,,False,
+896,Личная стратегия: полное руководство,https://www.mann-ivanov-ferber.ru/catalog/product/licnaia-strategiia-polnoe-rukovodstvo/,,False,
+897,Книга о менеджменте с Павлом Моляновым,https://www.mann-ivanov-ferber.ru/catalog/product/kniga-o-menedzmente-s-pavlom-molianovym/,,False,
+898,Гении и аутсайдеры. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/genii-i-autsaidery-legkii-vibor/,,False,
+899,Как разговаривать с мудаками. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/kak-razgovarivat-s-mudakami-legkii-vybor/,,False,
+900,Джедайские техники. Легкий выбор,https://www.mann-ivanov-ferber.ru/catalog/product/dzedaiskie-texniki-legkii-vybor/,,False,
+901,Бренд по-русски,https://www.mann-ivanov-ferber.ru/catalog/product/brend-po-russki/,,False,
+902,Центральный банк эпохи Набиуллиной,https://www.mann-ivanov-ferber.ru/catalog/product/centralnyi-bank-epoxi-nabiullinoi/,,False,
+903,Клиентократия,https://www.mann-ivanov-ferber.ru/catalog/product/klientokratiia/,,False,
+904,Цифровые экосистемы в бизнесе,https://www.mann-ivanov-ferber.ru/catalog/product/cifrovye-ekosistemy-v-biznese/,,False,
+905,Elon’s Algorithm,https://www.mann-ivanov-ferber.ru/catalog/product/elon-s-algorithm/,,False,
+906,Управлять данными дорого,https://www.mann-ivanov-ferber.ru/catalog/product/upravliat-dannymi-dorogo/,,False,
+907,Корпоративное управление в России,https://www.mann-ivanov-ferber.ru/catalog/product/korporativnoe-upravlenie-v-rossii/,,False,
+908,Принципы Евгения Давыдова,https://www.mann-ivanov-ferber.ru/catalog/product/principy-evgeniia-davydova/,,False,
+909,Аутентичный бизнес,https://www.mann-ivanov-ferber.ru/catalog/product/autenticnyi-biznes/,,False,
+910,Формула персонализации,https://www.mann-ivanov-ferber.ru/catalog/product/formula-personalizacii/,,False,
+911,Больше чем образование,https://www.mann-ivanov-ferber.ru/catalog/product/bolse-cem-obrazovanie/,,False,
+912,Решающие разговоры,https://www.mann-ivanov-ferber.ru/catalog/product/resaiushhie-razgovory/,,False,25.0
+913,Архетипы потребителей,https://www.mann-ivanov-ferber.ru/catalog/product/arxetipy-potrebitelei/,,False,
+914,Биография создателя Askona,https://www.mann-ivanov-ferber.ru/catalog/product/biografiia-sozdatelia-askona/,,False,
+915,你只是看起来很忙 (С виду занятые),https://www.mann-ivanov-ferber.ru/catalog/product/ni-zhi-shi-kan-qi-lai-hen-mang-s-vidu-zaniatye/,,False,
+916,Поколение ChatGPT,https://www.mann-ivanov-ferber.ru/catalog/product/gpt-generation/,,False,
+917,Магия утра для предпринимателей. MiraclePocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/magiia-utra-dlia-predprinimatelei-miraclepocketbooks/,,False,
+918,Магия утра для высоких продаж. MiraclePocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/magiia-utra-dlia-vysokix-prodaz-miraclepocketbooks/,,False,
+919,Магия утра для финансовой свободы. MiraclePocketbooks,https://www.mann-ivanov-ferber.ru/catalog/product/magiia-utra-dlia-finansovoi-svobody-miraclepocketbooks/,,False,
+920,The Fisherman’s Path to Leadership,https://www.mann-ivanov-ferber.ru/catalog/product/the-fisherman-s-path-to-leadership/,,False,
